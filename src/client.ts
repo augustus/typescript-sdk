@@ -105,6 +105,7 @@ import {
   PayoutListParams,
   PayoutListResponse,
   PayoutListResponsesCursorPage,
+  PayoutRetrieveProofOfPaymentResponse,
   PayoutRetrieveResponse,
   Payouts,
 } from './resources/payouts';
@@ -1066,6 +1067,7 @@ export declare namespace Augustus {
     type PayoutCreateResponse as PayoutCreateResponse,
     type PayoutRetrieveResponse as PayoutRetrieveResponse,
     type PayoutListResponse as PayoutListResponse,
+    type PayoutRetrieveProofOfPaymentResponse as PayoutRetrieveProofOfPaymentResponse,
     type PayoutListResponsesCursorPage as PayoutListResponsesCursorPage,
     type PayoutCreateParams as PayoutCreateParams,
     type PayoutListParams as PayoutListParams,

@@ -598,7 +598,7 @@ export namespace TransactionRetrieveResponse {
     /**
      * Type of the resource that originated this transaction.
      */
-    type: 'deposit' | 'payout' | 'return' | 'conversion';
+    type: 'deposit' | 'payout' | 'return' | 'conversion' | 'account_transfer';
   }
 }
 
@@ -1170,7 +1170,7 @@ export namespace TransactionListResponse {
     /**
      * Type of the resource that originated this transaction.
      */
-    type: 'deposit' | 'payout' | 'return' | 'conversion';
+    type: 'deposit' | 'payout' | 'return' | 'conversion' | 'account_transfer';
   }
 }
 

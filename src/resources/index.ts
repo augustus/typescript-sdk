@@ -84,6 +84,7 @@ export {
   type PayoutCreateResponse,
   type PayoutRetrieveResponse,
   type PayoutListResponse,
+  type PayoutRetrieveProofOfPaymentResponse,
   type PayoutCreateParams,
   type PayoutListParams,
   type PayoutListResponsesCursorPage,

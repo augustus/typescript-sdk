@@ -80,4 +80,16 @@ describe('resource payouts', () => {
       ),
     ).rejects.toThrow(Augustus.NotFoundError);
   });
+
+  // Mock server tests are disabled
+  test.skip('retrieveProofOfPayment', async () => {
+    const responsePromise = client.payouts.retrieveProofOfPayment('550e8400-e29b-41d4-a716-446655440003');
+    const rawResponse = await responsePromise.asResponse();
+    expect(rawResponse).toBeInstanceOf(Response);
+    const response = await responsePromise;
+    expect(response).not.toBeInstanceOf(Response);
+    const dataAndResponse = await responsePromise.withResponse();
+    expect(dataAndResponse.data).toBe(response);
+    expect(dataAndResponse.response).toBe(rawResponse);
+  });
 });
