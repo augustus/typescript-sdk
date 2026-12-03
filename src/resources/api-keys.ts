@@ -107,7 +107,7 @@ export namespace APIKeyIntrospectResponse {
      * Signature algorithm of the signing public key. `null` if the stored key type is
      * not recognised.
      */
-    algorithm: 'ed25519' | 'ecdsa_p256_sha256' | null;
+    algorithm: 'ed25519' | 'ecdsa_p256_sha256' | 'ml_dsa_87' | null;
 
     /**
      * RFC 7638 JWK thumbprint of the signing public key. Signed requests send it as
