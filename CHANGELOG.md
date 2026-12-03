@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.44.0](https://github.com/augustus/typescript-sdk/compare/v0.43.0...v0.44.0) (2026-12-03)
+
+
+### Features
+
+* **api:** new sdk build due to api update ([54cb3cd](https://github.com/augustus/typescript-sdk/commit/54cb3cdac9d78b06944b18e29534a17ef8fa7676))
+* **jup-2328:** sign banking sdk requests with ml-dsa-87 ([9a9f136](https://github.com/augustus/typescript-sdk/commit/9a9f136b8fc7ae75e0c21b866e537cd7ebe500be))
+* **jup-2328:** sign banking sdk requests with ml-dsa-87 ([5da72ff](https://github.com/augustus/typescript-sdk/commit/5da72ff22cefe84e52759dcd97072bb4abc113be))
+
 ## [0.43.0](https://github.com/augustus/typescript-sdk/compare/v0.42.0...v0.43.0) (2026-12-03)
 
 
