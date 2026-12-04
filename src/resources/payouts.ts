@@ -5604,8 +5604,9 @@ export namespace PayoutRetrieveProofOfPaymentResponse {
     account_number: string | null;
 
     /**
-     * BIC of the bank, or the clearing system and member id when the account has no
-     * BIC. Null if unknown.
+     * BIC of the bank named in the payment message, or of the account when the message
+     * names none. The clearing system and member id when there is no BIC. Null if
+     * unknown.
      */
     bank: string | null;
 
@@ -5835,8 +5836,9 @@ export namespace PayoutRetrieveProofOfPaymentResponse {
     account_number: string | null;
 
     /**
-     * BIC of the bank, or the clearing system and member id when the account has no
-     * BIC. Null if unknown.
+     * BIC of the bank named in the payment message, or of the account when the message
+     * names none. The clearing system and member id when there is no BIC. Null if
+     * unknown.
      */
     bank: string | null;
 
