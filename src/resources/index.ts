@@ -23,6 +23,15 @@ export {
   type AccountProgramListResponsesCursorPage,
 } from './account-programs';
 export {
+  AccountTransfers,
+  type AccountTransferCreateResponse,
+  type AccountTransferRetrieveResponse,
+  type AccountTransferListResponse,
+  type AccountTransferCreateParams,
+  type AccountTransferListParams,
+  type AccountTransferListResponsesCursorPage,
+} from './account-transfers';
+export {
   Accounts,
   type AccountCreateResponse,
   type AccountRetrieveResponse,
@@ -158,6 +167,10 @@ export {
   type CounterpartyUnblockedWebhookEvent,
   type CounterpartyUpdatedWebhookEvent,
   type PayoutTrackingEventCreatedWebhookEvent,
+  type AccountTransferCreatedWebhookEvent,
+  type AccountTransferCompletedWebhookEvent,
+  type AccountTransferFailedWebhookEvent,
+  type AccountTransferReturnedWebhookEvent,
   type PingTestWebhookEvent,
   type UnwrapWebhookEvent,
 } from './webhooks';

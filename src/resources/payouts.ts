@@ -5930,12 +5930,12 @@ export namespace PayoutRetrieveProofOfPaymentResponse {
    */
   export interface References {
     /**
-     * Reference the clearing system gave the payment, such as the IMAD on Fedwire.
+     * Reference the clearing system assigned to the payment.
      */
     clearing_system_reference: string | null;
 
     /**
-     * End-to-end id the payer set for the payment.
+     * End-to-end id assigned by the initiating party.
      */
     end_to_end_id: string | null;
 
@@ -6956,7 +6956,8 @@ export namespace PayoutRetrieveProofOfPaymentResponse {
     settlement_date: string | null;
 
     /**
-     * Times the accounts were debited and credited, or null if not reported.
+     * Times the settlement administrator debited and credited the payment, or null if
+     * not reported.
      */
     settlement_time_indication: Settlement.SettlementTimeIndication | null;
 
@@ -7463,16 +7464,19 @@ export namespace PayoutRetrieveProofOfPaymentResponse {
     }
 
     /**
-     * Times the accounts were debited and credited, or null if not reported.
+     * Times the settlement administrator debited and credited the payment, or null if
+     * not reported.
      */
     export interface SettlementTimeIndication {
       /**
-       * Time the payee account was credited, in ISO 8601 UTC.
+       * Time the settlement administrator credited the payment, in ISO 8601 UTC. Not the
+       * time the payee account was credited, which can be later.
        */
       credit_date_time: string | null;
 
       /**
-       * Time the payer account was debited, in ISO 8601 UTC.
+       * Time the settlement administrator debited the payment, in ISO 8601 UTC. Not the
+       * time the payer account was debited.
        */
       debit_date_time: string | null;
     }
@@ -7482,7 +7486,7 @@ export namespace PayoutRetrieveProofOfPaymentResponse {
      */
     export interface SettlementTimeRequest {
       /**
-       * Time by which the payment had to settle.
+       * Deadline for confirmed credit to CLS Bank's account at the central bank.
        */
       closing_time: string | null;
 

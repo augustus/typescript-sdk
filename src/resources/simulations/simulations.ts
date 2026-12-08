@@ -13,6 +13,12 @@ import {
   AccountProgramUnfreezeResponse,
   AccountPrograms,
 } from './account-programs';
+import * as AccountTransfersAPI from './account-transfers';
+import {
+  AccountTransferContinueResponse,
+  AccountTransferFailResponse,
+  AccountTransfers,
+} from './account-transfers';
 import * as AccountsAPI from './accounts';
 import {
   AccountCloseParams,
@@ -53,6 +59,9 @@ import {
 export class Simulations extends APIResource {
   deposits: DepositsAPI.Deposits = new DepositsAPI.Deposits(this._client);
   conversions: ConversionsAPI.Conversions = new ConversionsAPI.Conversions(this._client);
+  accountTransfers: AccountTransfersAPI.AccountTransfers = new AccountTransfersAPI.AccountTransfers(
+    this._client,
+  );
   counterparties: CounterpartiesAPI.Counterparties = new CounterpartiesAPI.Counterparties(this._client);
   payouts: PayoutsAPI.Payouts = new PayoutsAPI.Payouts(this._client);
   returns: ReturnsAPI.Returns = new ReturnsAPI.Returns(this._client);
@@ -62,6 +71,7 @@ export class Simulations extends APIResource {
 
 Simulations.Deposits = Deposits;
 Simulations.Conversions = Conversions;
+Simulations.AccountTransfers = AccountTransfers;
 Simulations.Counterparties = Counterparties;
 Simulations.Payouts = Payouts;
 Simulations.Returns = Returns;
@@ -79,6 +89,12 @@ export declare namespace Simulations {
     Conversions as Conversions,
     type ConversionContinueResponse as ConversionContinueResponse,
     type ConversionFailResponse as ConversionFailResponse,
+  };
+
+  export {
+    AccountTransfers as AccountTransfers,
+    type AccountTransferContinueResponse as AccountTransferContinueResponse,
+    type AccountTransferFailResponse as AccountTransferFailResponse,
   };
 
   export { Counterparties as Counterparties, type CounterpartyRejectResponse as CounterpartyRejectResponse };

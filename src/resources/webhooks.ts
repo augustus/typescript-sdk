@@ -16177,6 +16177,566 @@ export namespace PayoutTrackingEventCreatedWebhookEvent {
   }
 }
 
+export interface AccountTransferCreatedWebhookEvent {
+  /**
+   * Unique identifier for the event. Stable across retries.
+   */
+  id: string;
+
+  /**
+   * API version the payload was rendered at. Stable across retries and redeliveries.
+   */
+  api_version: string;
+
+  /**
+   * ISO 8601 UTC timestamp when the event was created.
+   */
+  date: string;
+
+  /**
+   * Full resource snapshot at the time of the event.
+   */
+  payload: AccountTransferCreatedWebhookEvent.Payload;
+
+  /**
+   * Event type in resource.action format.
+   */
+  type: 'account_transfer.created';
+}
+
+export namespace AccountTransferCreatedWebhookEvent {
+  /**
+   * Full resource snapshot at the time of the event.
+   */
+  export interface Payload {
+    /**
+     * Unique identifier of the account transfer.
+     */
+    id: string;
+
+    /**
+     * Amount as a string decimal (e.g. "100.50").
+     */
+    amount: string;
+
+    /**
+     * ISO 8601 UTC timestamp when the account transfer completed, or null.
+     */
+    completed_at: string | null;
+
+    /**
+     * ISO 8601 UTC timestamp when the account transfer was created.
+     */
+    created_at: string;
+
+    /**
+     * Currency code (ISO 4217 or crypto).
+     */
+    currency: 'EUR' | 'GBP' | 'USD' | 'USDC';
+
+    /**
+     * Failure details when status is failed, otherwise null.
+     */
+    failure: Payload.Failure | null;
+
+    /**
+     * Set of up to 50 key-value string pairs you can attach to store structured
+     * information, such as correlating this resource with an object in your own
+     * system. Keys may be up to 40 characters and values up to 500 characters.
+     */
+    metadata: { [key: string]: string };
+
+    /**
+     * ID of the account the money is taken from.
+     */
+    source_account_id: string;
+
+    /**
+     * Current status of the account transfer.
+     */
+    status: 'pending' | 'sent' | 'completed' | 'failed' | 'returned';
+
+    /**
+     * ID of the account the money is sent to.
+     */
+    target_account_id: string;
+
+    /**
+     * Resource type discriminator.
+     */
+    type: 'account_transfer';
+
+    /**
+     * Free text attached to the transfer. It appears on the transactions of both
+     * accounts. Null when none was given.
+     */
+    unstructured_remittance_information: string | null;
+
+    /**
+     * ISO 8601 UTC timestamp when the account transfer was last updated.
+     */
+    updated_at: string;
+  }
+
+  export namespace Payload {
+    /**
+     * Failure details when status is failed, otherwise null.
+     */
+    export interface Failure {
+      /**
+       * Failure code.
+       */
+      code:
+        | 'account_closed'
+        | 'account_blocked'
+        | 'insufficient_funds'
+        | 'invalid_account_format'
+        | 'invalid_routing_number'
+        | 'invalid_instruction'
+        | 'invalid_amount'
+        | 'invalid_time'
+        | 'duplicate_transaction'
+        | 'payee_verification_failed'
+        | 'return_not_possible'
+        | 'system_error'
+        | 'provider_system_error'
+        | 'rejected_by_correspondent_bank'
+        | 'blocked_by_review'
+        | 'unknown';
+
+      /**
+       * Human-readable description of the failure.
+       */
+      message: string;
+
+      /**
+       * Whether the account transfer can be retried.
+       */
+      retry: boolean;
+    }
+  }
+}
+
+export interface AccountTransferCompletedWebhookEvent {
+  /**
+   * Unique identifier for the event. Stable across retries.
+   */
+  id: string;
+
+  /**
+   * API version the payload was rendered at. Stable across retries and redeliveries.
+   */
+  api_version: string;
+
+  /**
+   * ISO 8601 UTC timestamp when the event was created.
+   */
+  date: string;
+
+  /**
+   * Full resource snapshot at the time of the event.
+   */
+  payload: AccountTransferCompletedWebhookEvent.Payload;
+
+  /**
+   * Event type in resource.action format.
+   */
+  type: 'account_transfer.completed';
+}
+
+export namespace AccountTransferCompletedWebhookEvent {
+  /**
+   * Full resource snapshot at the time of the event.
+   */
+  export interface Payload {
+    /**
+     * Unique identifier of the account transfer.
+     */
+    id: string;
+
+    /**
+     * Amount as a string decimal (e.g. "100.50").
+     */
+    amount: string;
+
+    /**
+     * ISO 8601 UTC timestamp when the account transfer completed, or null.
+     */
+    completed_at: string | null;
+
+    /**
+     * ISO 8601 UTC timestamp when the account transfer was created.
+     */
+    created_at: string;
+
+    /**
+     * Currency code (ISO 4217 or crypto).
+     */
+    currency: 'EUR' | 'GBP' | 'USD' | 'USDC';
+
+    /**
+     * Failure details when status is failed, otherwise null.
+     */
+    failure: Payload.Failure | null;
+
+    /**
+     * Set of up to 50 key-value string pairs you can attach to store structured
+     * information, such as correlating this resource with an object in your own
+     * system. Keys may be up to 40 characters and values up to 500 characters.
+     */
+    metadata: { [key: string]: string };
+
+    /**
+     * ID of the account the money is taken from.
+     */
+    source_account_id: string;
+
+    /**
+     * Current status of the account transfer.
+     */
+    status: 'pending' | 'sent' | 'completed' | 'failed' | 'returned';
+
+    /**
+     * ID of the account the money is sent to.
+     */
+    target_account_id: string;
+
+    /**
+     * Resource type discriminator.
+     */
+    type: 'account_transfer';
+
+    /**
+     * Free text attached to the transfer. It appears on the transactions of both
+     * accounts. Null when none was given.
+     */
+    unstructured_remittance_information: string | null;
+
+    /**
+     * ISO 8601 UTC timestamp when the account transfer was last updated.
+     */
+    updated_at: string;
+  }
+
+  export namespace Payload {
+    /**
+     * Failure details when status is failed, otherwise null.
+     */
+    export interface Failure {
+      /**
+       * Failure code.
+       */
+      code:
+        | 'account_closed'
+        | 'account_blocked'
+        | 'insufficient_funds'
+        | 'invalid_account_format'
+        | 'invalid_routing_number'
+        | 'invalid_instruction'
+        | 'invalid_amount'
+        | 'invalid_time'
+        | 'duplicate_transaction'
+        | 'payee_verification_failed'
+        | 'return_not_possible'
+        | 'system_error'
+        | 'provider_system_error'
+        | 'rejected_by_correspondent_bank'
+        | 'blocked_by_review'
+        | 'unknown';
+
+      /**
+       * Human-readable description of the failure.
+       */
+      message: string;
+
+      /**
+       * Whether the account transfer can be retried.
+       */
+      retry: boolean;
+    }
+  }
+}
+
+export interface AccountTransferFailedWebhookEvent {
+  /**
+   * Unique identifier for the event. Stable across retries.
+   */
+  id: string;
+
+  /**
+   * API version the payload was rendered at. Stable across retries and redeliveries.
+   */
+  api_version: string;
+
+  /**
+   * ISO 8601 UTC timestamp when the event was created.
+   */
+  date: string;
+
+  /**
+   * Full resource snapshot at the time of the event.
+   */
+  payload: AccountTransferFailedWebhookEvent.Payload;
+
+  /**
+   * Event type in resource.action format.
+   */
+  type: 'account_transfer.failed';
+}
+
+export namespace AccountTransferFailedWebhookEvent {
+  /**
+   * Full resource snapshot at the time of the event.
+   */
+  export interface Payload {
+    /**
+     * Unique identifier of the account transfer.
+     */
+    id: string;
+
+    /**
+     * Amount as a string decimal (e.g. "100.50").
+     */
+    amount: string;
+
+    /**
+     * ISO 8601 UTC timestamp when the account transfer completed, or null.
+     */
+    completed_at: string | null;
+
+    /**
+     * ISO 8601 UTC timestamp when the account transfer was created.
+     */
+    created_at: string;
+
+    /**
+     * Currency code (ISO 4217 or crypto).
+     */
+    currency: 'EUR' | 'GBP' | 'USD' | 'USDC';
+
+    /**
+     * Failure details when status is failed, otherwise null.
+     */
+    failure: Payload.Failure | null;
+
+    /**
+     * Set of up to 50 key-value string pairs you can attach to store structured
+     * information, such as correlating this resource with an object in your own
+     * system. Keys may be up to 40 characters and values up to 500 characters.
+     */
+    metadata: { [key: string]: string };
+
+    /**
+     * ID of the account the money is taken from.
+     */
+    source_account_id: string;
+
+    /**
+     * Current status of the account transfer.
+     */
+    status: 'pending' | 'sent' | 'completed' | 'failed' | 'returned';
+
+    /**
+     * ID of the account the money is sent to.
+     */
+    target_account_id: string;
+
+    /**
+     * Resource type discriminator.
+     */
+    type: 'account_transfer';
+
+    /**
+     * Free text attached to the transfer. It appears on the transactions of both
+     * accounts. Null when none was given.
+     */
+    unstructured_remittance_information: string | null;
+
+    /**
+     * ISO 8601 UTC timestamp when the account transfer was last updated.
+     */
+    updated_at: string;
+  }
+
+  export namespace Payload {
+    /**
+     * Failure details when status is failed, otherwise null.
+     */
+    export interface Failure {
+      /**
+       * Failure code.
+       */
+      code:
+        | 'account_closed'
+        | 'account_blocked'
+        | 'insufficient_funds'
+        | 'invalid_account_format'
+        | 'invalid_routing_number'
+        | 'invalid_instruction'
+        | 'invalid_amount'
+        | 'invalid_time'
+        | 'duplicate_transaction'
+        | 'payee_verification_failed'
+        | 'return_not_possible'
+        | 'system_error'
+        | 'provider_system_error'
+        | 'rejected_by_correspondent_bank'
+        | 'blocked_by_review'
+        | 'unknown';
+
+      /**
+       * Human-readable description of the failure.
+       */
+      message: string;
+
+      /**
+       * Whether the account transfer can be retried.
+       */
+      retry: boolean;
+    }
+  }
+}
+
+export interface AccountTransferReturnedWebhookEvent {
+  /**
+   * Unique identifier for the event. Stable across retries.
+   */
+  id: string;
+
+  /**
+   * API version the payload was rendered at. Stable across retries and redeliveries.
+   */
+  api_version: string;
+
+  /**
+   * ISO 8601 UTC timestamp when the event was created.
+   */
+  date: string;
+
+  /**
+   * Full resource snapshot at the time of the event.
+   */
+  payload: AccountTransferReturnedWebhookEvent.Payload;
+
+  /**
+   * Event type in resource.action format.
+   */
+  type: 'account_transfer.returned';
+}
+
+export namespace AccountTransferReturnedWebhookEvent {
+  /**
+   * Full resource snapshot at the time of the event.
+   */
+  export interface Payload {
+    /**
+     * Unique identifier of the account transfer.
+     */
+    id: string;
+
+    /**
+     * Amount as a string decimal (e.g. "100.50").
+     */
+    amount: string;
+
+    /**
+     * ISO 8601 UTC timestamp when the account transfer completed, or null.
+     */
+    completed_at: string | null;
+
+    /**
+     * ISO 8601 UTC timestamp when the account transfer was created.
+     */
+    created_at: string;
+
+    /**
+     * Currency code (ISO 4217 or crypto).
+     */
+    currency: 'EUR' | 'GBP' | 'USD' | 'USDC';
+
+    /**
+     * Failure details when status is failed, otherwise null.
+     */
+    failure: Payload.Failure | null;
+
+    /**
+     * Set of up to 50 key-value string pairs you can attach to store structured
+     * information, such as correlating this resource with an object in your own
+     * system. Keys may be up to 40 characters and values up to 500 characters.
+     */
+    metadata: { [key: string]: string };
+
+    /**
+     * ID of the account the money is taken from.
+     */
+    source_account_id: string;
+
+    /**
+     * Current status of the account transfer.
+     */
+    status: 'pending' | 'sent' | 'completed' | 'failed' | 'returned';
+
+    /**
+     * ID of the account the money is sent to.
+     */
+    target_account_id: string;
+
+    /**
+     * Resource type discriminator.
+     */
+    type: 'account_transfer';
+
+    /**
+     * Free text attached to the transfer. It appears on the transactions of both
+     * accounts. Null when none was given.
+     */
+    unstructured_remittance_information: string | null;
+
+    /**
+     * ISO 8601 UTC timestamp when the account transfer was last updated.
+     */
+    updated_at: string;
+  }
+
+  export namespace Payload {
+    /**
+     * Failure details when status is failed, otherwise null.
+     */
+    export interface Failure {
+      /**
+       * Failure code.
+       */
+      code:
+        | 'account_closed'
+        | 'account_blocked'
+        | 'insufficient_funds'
+        | 'invalid_account_format'
+        | 'invalid_routing_number'
+        | 'invalid_instruction'
+        | 'invalid_amount'
+        | 'invalid_time'
+        | 'duplicate_transaction'
+        | 'payee_verification_failed'
+        | 'return_not_possible'
+        | 'system_error'
+        | 'provider_system_error'
+        | 'rejected_by_correspondent_bank'
+        | 'blocked_by_review'
+        | 'unknown';
+
+      /**
+       * Human-readable description of the failure.
+       */
+      message: string;
+
+      /**
+       * Whether the account transfer can be retried.
+       */
+      retry: boolean;
+    }
+  }
+}
+
 export interface PingTestWebhookEvent {
   /**
    * Unique identifier for the event. Stable across retries.
@@ -16265,6 +16825,10 @@ export type UnwrapWebhookEvent =
   | CounterpartyUnblockedWebhookEvent
   | CounterpartyUpdatedWebhookEvent
   | PayoutTrackingEventCreatedWebhookEvent
+  | AccountTransferCreatedWebhookEvent
+  | AccountTransferCompletedWebhookEvent
+  | AccountTransferFailedWebhookEvent
+  | AccountTransferReturnedWebhookEvent
   | PingTestWebhookEvent;
 
 export declare namespace Webhooks {
@@ -16296,6 +16860,10 @@ export declare namespace Webhooks {
     type CounterpartyUnblockedWebhookEvent as CounterpartyUnblockedWebhookEvent,
     type CounterpartyUpdatedWebhookEvent as CounterpartyUpdatedWebhookEvent,
     type PayoutTrackingEventCreatedWebhookEvent as PayoutTrackingEventCreatedWebhookEvent,
+    type AccountTransferCreatedWebhookEvent as AccountTransferCreatedWebhookEvent,
+    type AccountTransferCompletedWebhookEvent as AccountTransferCompletedWebhookEvent,
+    type AccountTransferFailedWebhookEvent as AccountTransferFailedWebhookEvent,
+    type AccountTransferReturnedWebhookEvent as AccountTransferReturnedWebhookEvent,
     type PingTestWebhookEvent as PingTestWebhookEvent,
     type UnwrapWebhookEvent as UnwrapWebhookEvent,
   };

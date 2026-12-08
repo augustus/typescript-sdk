@@ -12,6 +12,11 @@ export {
   type AccountProgramDrainParams,
 } from './account-programs';
 export {
+  AccountTransfers,
+  type AccountTransferContinueResponse,
+  type AccountTransferFailResponse,
+} from './account-transfers';
+export {
   Accounts,
   type AccountCreateResponse,
   type AccountCloseResponse,

@@ -41,6 +41,15 @@ import {
   AccountPrograms,
 } from './resources/account-programs';
 import {
+  AccountTransferCreateParams,
+  AccountTransferCreateResponse,
+  AccountTransferListParams,
+  AccountTransferListResponse,
+  AccountTransferListResponsesCursorPage,
+  AccountTransferRetrieveResponse,
+  AccountTransfers,
+} from './resources/account-transfers';
+import {
   AccountCloseParams,
   AccountCloseResponse,
   AccountCreateParams,
@@ -153,6 +162,10 @@ import {
   AccountFrozenWebhookEvent,
   AccountHolderActiveWebhookEvent,
   AccountHolderClosedWebhookEvent,
+  AccountTransferCompletedWebhookEvent,
+  AccountTransferCreatedWebhookEvent,
+  AccountTransferFailedWebhookEvent,
+  AccountTransferReturnedWebhookEvent,
   AccountUnfrozenWebhookEvent,
   ConversionCompletedWebhookEvent,
   ConversionCreatedWebhookEvent,
@@ -989,6 +1002,7 @@ export class Augustus {
   simulations: API.Simulations = new API.Simulations(this);
   transactions: API.Transactions = new API.Transactions(this);
   conversions: API.Conversions = new API.Conversions(this);
+  accountTransfers: API.AccountTransfers = new API.AccountTransfers(this);
   quotes: API.Quotes = new API.Quotes(this);
   accounts: API.Accounts = new API.Accounts(this);
   accountPrograms: API.AccountPrograms = new API.AccountPrograms(this);
@@ -1010,6 +1024,7 @@ Augustus.Deposits = Deposits;
 Augustus.Simulations = Simulations;
 Augustus.Transactions = Transactions;
 Augustus.Conversions = Conversions;
+Augustus.AccountTransfers = AccountTransfers;
 Augustus.Quotes = Quotes;
 Augustus.Accounts = Accounts;
 Augustus.AccountPrograms = AccountPrograms;
@@ -1058,6 +1073,10 @@ export declare namespace Augustus {
     type CounterpartyUnblockedWebhookEvent as CounterpartyUnblockedWebhookEvent,
     type CounterpartyUpdatedWebhookEvent as CounterpartyUpdatedWebhookEvent,
     type PayoutTrackingEventCreatedWebhookEvent as PayoutTrackingEventCreatedWebhookEvent,
+    type AccountTransferCreatedWebhookEvent as AccountTransferCreatedWebhookEvent,
+    type AccountTransferCompletedWebhookEvent as AccountTransferCompletedWebhookEvent,
+    type AccountTransferFailedWebhookEvent as AccountTransferFailedWebhookEvent,
+    type AccountTransferReturnedWebhookEvent as AccountTransferReturnedWebhookEvent,
     type PingTestWebhookEvent as PingTestWebhookEvent,
     type UnwrapWebhookEvent as UnwrapWebhookEvent,
   };
@@ -1107,6 +1126,16 @@ export declare namespace Augustus {
     type ConversionListResponsesCursorPage as ConversionListResponsesCursorPage,
     type ConversionCreateParams as ConversionCreateParams,
     type ConversionListParams as ConversionListParams,
+  };
+
+  export {
+    AccountTransfers as AccountTransfers,
+    type AccountTransferCreateResponse as AccountTransferCreateResponse,
+    type AccountTransferRetrieveResponse as AccountTransferRetrieveResponse,
+    type AccountTransferListResponse as AccountTransferListResponse,
+    type AccountTransferListResponsesCursorPage as AccountTransferListResponsesCursorPage,
+    type AccountTransferCreateParams as AccountTransferCreateParams,
+    type AccountTransferListParams as AccountTransferListParams,
   };
 
   export { Quotes as Quotes };

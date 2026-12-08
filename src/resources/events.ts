@@ -82,6 +82,10 @@ export interface EventRetrieveResponse {
     | 'counterparty.unblocked'
     | 'counterparty.updated'
     | 'payout_tracking_event.created'
+    | 'account_transfer.created'
+    | 'account_transfer.completed'
+    | 'account_transfer.failed'
+    | 'account_transfer.returned'
     | 'ping.test';
 
   /**
@@ -144,6 +148,10 @@ export interface EventListResponse {
     | 'counterparty.unblocked'
     | 'counterparty.updated'
     | 'payout_tracking_event.created'
+    | 'account_transfer.created'
+    | 'account_transfer.completed'
+    | 'account_transfer.failed'
+    | 'account_transfer.returned'
     | 'ping.test';
 
   /**
@@ -186,6 +194,10 @@ export interface EventListParams extends CursorPageParams {
     | 'counterparty.unblocked'
     | 'counterparty.updated'
     | 'payout_tracking_event.created'
+    | 'account_transfer.created'
+    | 'account_transfer.completed'
+    | 'account_transfer.failed'
+    | 'account_transfer.returned'
     | 'ping.test';
 }
 

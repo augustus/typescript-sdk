@@ -55,7 +55,9 @@ export namespace ScopeListResponse {
       | 'webhook_deliveries:write'
       | 'transactions:read'
       | 'simulations:write'
-      | 'payout_tracking_events:read';
+      | 'payout_tracking_events:read'
+      | 'account_transfers:read'
+      | 'account_transfers:write';
 
     /**
      * Action category.

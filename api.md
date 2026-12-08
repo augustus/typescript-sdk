@@ -29,6 +29,10 @@ Types:
 - <code><a href="./src/resources/webhooks.ts">CounterpartyUnblockedWebhookEvent</a></code>
 - <code><a href="./src/resources/webhooks.ts">CounterpartyUpdatedWebhookEvent</a></code>
 - <code><a href="./src/resources/webhooks.ts">PayoutTrackingEventCreatedWebhookEvent</a></code>
+- <code><a href="./src/resources/webhooks.ts">AccountTransferCreatedWebhookEvent</a></code>
+- <code><a href="./src/resources/webhooks.ts">AccountTransferCompletedWebhookEvent</a></code>
+- <code><a href="./src/resources/webhooks.ts">AccountTransferFailedWebhookEvent</a></code>
+- <code><a href="./src/resources/webhooks.ts">AccountTransferReturnedWebhookEvent</a></code>
 - <code><a href="./src/resources/webhooks.ts">PingTestWebhookEvent</a></code>
 - <code><a href="./src/resources/webhooks.ts">UnwrapWebhookEvent</a></code>
 
@@ -99,6 +103,18 @@ Methods:
 
 - <code title="post /v1/simulations/conversions/{id}/continue">client.simulations.conversions.<a href="./src/resources/simulations/conversions.ts">continue</a>(id) -> ConversionContinueResponse</code>
 - <code title="post /v1/simulations/conversions/{id}/fail">client.simulations.conversions.<a href="./src/resources/simulations/conversions.ts">fail</a>(id) -> ConversionFailResponse</code>
+
+## AccountTransfers
+
+Types:
+
+- <code><a href="./src/resources/simulations/account-transfers.ts">AccountTransferContinueResponse</a></code>
+- <code><a href="./src/resources/simulations/account-transfers.ts">AccountTransferFailResponse</a></code>
+
+Methods:
+
+- <code title="post /v1/simulations/account_transfers/{id}/continue">client.simulations.accountTransfers.<a href="./src/resources/simulations/account-transfers.ts">continue</a>(id) -> AccountTransferContinueResponse</code>
+- <code title="post /v1/simulations/account_transfers/{id}/fail">client.simulations.accountTransfers.<a href="./src/resources/simulations/account-transfers.ts">fail</a>(id) -> AccountTransferFailResponse</code>
 
 ## Counterparties
 
@@ -199,6 +215,20 @@ Methods:
 - <code title="post /v1/conversions">client.conversions.<a href="./src/resources/conversions.ts">create</a>({ ...params }) -> ConversionCreateResponse</code>
 - <code title="get /v1/conversions/{id}">client.conversions.<a href="./src/resources/conversions.ts">retrieve</a>(id) -> ConversionRetrieveResponse</code>
 - <code title="get /v1/conversions">client.conversions.<a href="./src/resources/conversions.ts">list</a>({ ...params }) -> ConversionListResponsesCursorPage</code>
+
+# AccountTransfers
+
+Types:
+
+- <code><a href="./src/resources/account-transfers.ts">AccountTransferCreateResponse</a></code>
+- <code><a href="./src/resources/account-transfers.ts">AccountTransferRetrieveResponse</a></code>
+- <code><a href="./src/resources/account-transfers.ts">AccountTransferListResponse</a></code>
+
+Methods:
+
+- <code title="post /v1/account_transfers">client.accountTransfers.<a href="./src/resources/account-transfers.ts">create</a>({ ...params }) -> AccountTransferCreateResponse</code>
+- <code title="get /v1/account_transfers/{id}">client.accountTransfers.<a href="./src/resources/account-transfers.ts">retrieve</a>(id) -> AccountTransferRetrieveResponse</code>
+- <code title="get /v1/account_transfers">client.accountTransfers.<a href="./src/resources/account-transfers.ts">list</a>({ ...params }) -> AccountTransferListResponsesCursorPage</code>
 
 # Quotes
 

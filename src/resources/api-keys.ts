@@ -83,6 +83,8 @@ export interface APIKeyIntrospectResponse {
     | 'transactions:read'
     | 'simulations:write'
     | 'payout_tracking_events:read'
+    | 'account_transfers:read'
+    | 'account_transfers:write'
   >;
 
   /**

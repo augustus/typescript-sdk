@@ -160,6 +160,10 @@ export interface WebhookSubscriptionCreateResponse {
     | 'counterparty.unblocked'
     | 'counterparty.updated'
     | 'payout_tracking_event.created'
+    | 'account_transfer.created'
+    | 'account_transfer.completed'
+    | 'account_transfer.failed'
+    | 'account_transfer.returned'
   >;
 
   /**
@@ -227,6 +231,10 @@ export interface WebhookSubscriptionRetrieveResponse {
     | 'counterparty.unblocked'
     | 'counterparty.updated'
     | 'payout_tracking_event.created'
+    | 'account_transfer.created'
+    | 'account_transfer.completed'
+    | 'account_transfer.failed'
+    | 'account_transfer.returned'
   >;
 
   /**
@@ -294,6 +302,10 @@ export interface WebhookSubscriptionUpdateResponse {
     | 'counterparty.unblocked'
     | 'counterparty.updated'
     | 'payout_tracking_event.created'
+    | 'account_transfer.created'
+    | 'account_transfer.completed'
+    | 'account_transfer.failed'
+    | 'account_transfer.returned'
   >;
 
   /**
@@ -361,6 +373,10 @@ export interface WebhookSubscriptionListResponse {
     | 'counterparty.unblocked'
     | 'counterparty.updated'
     | 'payout_tracking_event.created'
+    | 'account_transfer.created'
+    | 'account_transfer.completed'
+    | 'account_transfer.failed'
+    | 'account_transfer.returned'
   >;
 
   /**
@@ -428,6 +444,10 @@ export interface WebhookSubscriptionDeleteResponse {
     | 'counterparty.unblocked'
     | 'counterparty.updated'
     | 'payout_tracking_event.created'
+    | 'account_transfer.created'
+    | 'account_transfer.completed'
+    | 'account_transfer.failed'
+    | 'account_transfer.returned'
   >;
 
   /**
@@ -507,6 +527,10 @@ export interface WebhookSubscriptionSendTestEventResponse {
     | 'counterparty.unblocked'
     | 'counterparty.updated'
     | 'payout_tracking_event.created'
+    | 'account_transfer.created'
+    | 'account_transfer.completed'
+    | 'account_transfer.failed'
+    | 'account_transfer.returned'
     | 'ping.test';
 
   /**
@@ -547,6 +571,10 @@ export interface WebhookSubscriptionCreateParams {
     | 'counterparty.unblocked'
     | 'counterparty.updated'
     | 'payout_tracking_event.created'
+    | 'account_transfer.created'
+    | 'account_transfer.completed'
+    | 'account_transfer.failed'
+    | 'account_transfer.returned'
     | '*'
   >;
 
@@ -596,6 +624,10 @@ export interface WebhookSubscriptionUpdateParams {
     | 'counterparty.unblocked'
     | 'counterparty.updated'
     | 'payout_tracking_event.created'
+    | 'account_transfer.created'
+    | 'account_transfer.completed'
+    | 'account_transfer.failed'
+    | 'account_transfer.returned'
     | '*'
   > | null;
 
