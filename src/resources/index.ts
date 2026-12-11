@@ -104,6 +104,7 @@ export {
   type ReturnCreateResponse,
   type ReturnRetrieveResponse,
   type ReturnListResponse,
+  type ReturnRetrieveProofOfPaymentResponse,
   type ReturnCreateParams,
   type ReturnListParams,
   type ReturnListResponsesCursorPage,

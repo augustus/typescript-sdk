@@ -78,6 +78,16 @@ export interface ConversionCreateResponse {
   created_at: string;
 
   /**
+   * Actual converted amounts, or null until the conversion fills.
+   */
+  filled: ConversionCreateResponse.Filled | null;
+
+  /**
+   * Conversion requested amounts.
+   */
+  intent: ConversionCreateResponse.Intent;
+
+  /**
    * Set of up to 50 key-value string pairs you can attach to store structured
    * information, such as correlating this resource with an object in your own
    * system. Keys may be up to 40 characters and values up to 500 characters.
@@ -90,11 +100,6 @@ export interface ConversionCreateResponse {
   source_account_id: string | null;
 
   /**
-   * Amount as a string decimal (e.g. "100.50").
-   */
-  source_amount: string;
-
-  /**
    * Current status of the conversion.
    */
   status: 'initiated' | 'pending' | 'completed' | 'failed';
@@ -105,11 +110,6 @@ export interface ConversionCreateResponse {
   target_account_id: string | null;
 
   /**
-   * Amount as a string decimal (e.g. "100.50").
-   */
-  target_amount: string;
-
-  /**
    * Resource type discriminator.
    */
   type: 'conversion';
@@ -118,6 +118,33 @@ export interface ConversionCreateResponse {
    * ISO 8601 UTC timestamp when the conversion was last updated.
    */
   updated_at: string;
+}
+
+export namespace ConversionCreateResponse {
+  /**
+   * Actual converted amounts, or null until the conversion fills.
+   */
+  export interface Filled {
+    /**
+     * Source amount converted, as a string decimal (e.g. "100.50").
+     */
+    source_amount: string;
+
+    /**
+     * Target amount the conversion pays out, as a string decimal (e.g. "100.50").
+     */
+    target_amount: string;
+  }
+
+  /**
+   * Conversion requested amounts.
+   */
+  export interface Intent {
+    /**
+     * Source amount requested, as a string decimal (e.g. "100.50").
+     */
+    source_amount: string;
+  }
 }
 
 export interface ConversionRetrieveResponse {
@@ -137,6 +164,16 @@ export interface ConversionRetrieveResponse {
   created_at: string;
 
   /**
+   * Actual converted amounts, or null until the conversion fills.
+   */
+  filled: ConversionRetrieveResponse.Filled | null;
+
+  /**
+   * Conversion requested amounts.
+   */
+  intent: ConversionRetrieveResponse.Intent;
+
+  /**
    * Set of up to 50 key-value string pairs you can attach to store structured
    * information, such as correlating this resource with an object in your own
    * system. Keys may be up to 40 characters and values up to 500 characters.
@@ -149,11 +186,6 @@ export interface ConversionRetrieveResponse {
   source_account_id: string | null;
 
   /**
-   * Amount as a string decimal (e.g. "100.50").
-   */
-  source_amount: string;
-
-  /**
    * Current status of the conversion.
    */
   status: 'initiated' | 'pending' | 'completed' | 'failed';
@@ -164,11 +196,6 @@ export interface ConversionRetrieveResponse {
   target_account_id: string | null;
 
   /**
-   * Amount as a string decimal (e.g. "100.50").
-   */
-  target_amount: string;
-
-  /**
    * Resource type discriminator.
    */
   type: 'conversion';
@@ -177,6 +204,33 @@ export interface ConversionRetrieveResponse {
    * ISO 8601 UTC timestamp when the conversion was last updated.
    */
   updated_at: string;
+}
+
+export namespace ConversionRetrieveResponse {
+  /**
+   * Actual converted amounts, or null until the conversion fills.
+   */
+  export interface Filled {
+    /**
+     * Source amount converted, as a string decimal (e.g. "100.50").
+     */
+    source_amount: string;
+
+    /**
+     * Target amount the conversion pays out, as a string decimal (e.g. "100.50").
+     */
+    target_amount: string;
+  }
+
+  /**
+   * Conversion requested amounts.
+   */
+  export interface Intent {
+    /**
+     * Source amount requested, as a string decimal (e.g. "100.50").
+     */
+    source_amount: string;
+  }
 }
 
 export interface ConversionListResponse {
@@ -196,6 +250,16 @@ export interface ConversionListResponse {
   created_at: string;
 
   /**
+   * Actual converted amounts, or null until the conversion fills.
+   */
+  filled: ConversionListResponse.Filled | null;
+
+  /**
+   * Conversion requested amounts.
+   */
+  intent: ConversionListResponse.Intent;
+
+  /**
    * Set of up to 50 key-value string pairs you can attach to store structured
    * information, such as correlating this resource with an object in your own
    * system. Keys may be up to 40 characters and values up to 500 characters.
@@ -208,11 +272,6 @@ export interface ConversionListResponse {
   source_account_id: string | null;
 
   /**
-   * Amount as a string decimal (e.g. "100.50").
-   */
-  source_amount: string;
-
-  /**
    * Current status of the conversion.
    */
   status: 'initiated' | 'pending' | 'completed' | 'failed';
@@ -223,11 +282,6 @@ export interface ConversionListResponse {
   target_account_id: string | null;
 
   /**
-   * Amount as a string decimal (e.g. "100.50").
-   */
-  target_amount: string;
-
-  /**
    * Resource type discriminator.
    */
   type: 'conversion';
@@ -236,6 +290,33 @@ export interface ConversionListResponse {
    * ISO 8601 UTC timestamp when the conversion was last updated.
    */
   updated_at: string;
+}
+
+export namespace ConversionListResponse {
+  /**
+   * Actual converted amounts, or null until the conversion fills.
+   */
+  export interface Filled {
+    /**
+     * Source amount converted, as a string decimal (e.g. "100.50").
+     */
+    source_amount: string;
+
+    /**
+     * Target amount the conversion pays out, as a string decimal (e.g. "100.50").
+     */
+    target_amount: string;
+  }
+
+  /**
+   * Conversion requested amounts.
+   */
+  export interface Intent {
+    /**
+     * Source amount requested, as a string decimal (e.g. "100.50").
+     */
+    source_amount: string;
+  }
 }
 
 export interface ConversionCreateParams {

@@ -8293,12 +8293,16 @@ export interface PayoutCreateParams {
   /**
    * Settlement rail the counterparty is reachable on. Selected automatically when
    * omitted. Validated against the counterparty financial address at runtime.
+   * `internal` settles as an instant book transfer to another Augustus account. It
+   * is accepted only when the counterparty is one and its holder name matches that
+   * account.
    */
   rail?:
     | 'sepa'
     | 'sepa_instant'
     | 'faster_payments'
     | 'swift'
+    | 'internal'
     | 'ach'
     | 'fedwire'
     | 'ethereum'

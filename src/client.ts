@@ -124,6 +124,7 @@ import {
   ReturnListParams,
   ReturnListResponse,
   ReturnListResponsesCursorPage,
+  ReturnRetrieveProofOfPaymentResponse,
   ReturnRetrieveResponse,
   Returns,
 } from './resources/returns';
@@ -1196,6 +1197,7 @@ export declare namespace Augustus {
     type ReturnCreateResponse as ReturnCreateResponse,
     type ReturnRetrieveResponse as ReturnRetrieveResponse,
     type ReturnListResponse as ReturnListResponse,
+    type ReturnRetrieveProofOfPaymentResponse as ReturnRetrieveProofOfPaymentResponse,
     type ReturnListResponsesCursorPage as ReturnListResponsesCursorPage,
     type ReturnCreateParams as ReturnCreateParams,
     type ReturnListParams as ReturnListParams,

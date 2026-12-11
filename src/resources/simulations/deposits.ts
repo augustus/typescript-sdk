@@ -522,14 +522,18 @@ export namespace DepositCreateParams {
       line_1: string;
 
       /**
-       * Postal or ZIP code.
-       */
-      postal_code: string;
-
-      /**
        * Secondary street address. Optional; omit or send null if not recorded.
        */
       line_2?: string | null;
+
+      /**
+       * Postal or ZIP code. Required, except for these countries without postal codes,
+       * where it may be omitted or null: AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV,
+       * BW, BZ, CF, CG, CI, CK, CM, CW, DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY,
+       * ML, MO, MR, QA, RW, SB, SC, SL, SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG,
+       * UM, VU, YE, ZW.
+       */
+      postal_code?: string | null;
 
       /**
        * State, province, or region. Optional; omit or send null if not recorded.

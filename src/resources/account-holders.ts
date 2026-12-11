@@ -503,9 +503,12 @@ export namespace AccountHolderCreateResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -1107,9 +1110,12 @@ export namespace AccountHolderCreateResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -1792,9 +1798,12 @@ export namespace AccountHolderCreateResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -2396,9 +2405,12 @@ export namespace AccountHolderCreateResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -2759,9 +2771,12 @@ export namespace AccountHolderCreateResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -3367,9 +3382,12 @@ export namespace AccountHolderCreateResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -3681,9 +3699,12 @@ export namespace AccountHolderCreateResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -3994,9 +4015,12 @@ export namespace AccountHolderCreateResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -4429,9 +4453,12 @@ export namespace AccountHolderRetrieveResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -5033,9 +5060,12 @@ export namespace AccountHolderRetrieveResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -5718,9 +5748,12 @@ export namespace AccountHolderRetrieveResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -6322,9 +6355,12 @@ export namespace AccountHolderRetrieveResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -6685,9 +6721,12 @@ export namespace AccountHolderRetrieveResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -7293,9 +7332,12 @@ export namespace AccountHolderRetrieveResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -7607,9 +7649,12 @@ export namespace AccountHolderRetrieveResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -7920,9 +7965,12 @@ export namespace AccountHolderRetrieveResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -8355,9 +8403,12 @@ export namespace AccountHolderUpdateResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -8959,9 +9010,12 @@ export namespace AccountHolderUpdateResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -9644,9 +9698,12 @@ export namespace AccountHolderUpdateResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -10248,9 +10305,12 @@ export namespace AccountHolderUpdateResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -10611,9 +10671,12 @@ export namespace AccountHolderUpdateResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -11219,9 +11282,12 @@ export namespace AccountHolderUpdateResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -11533,9 +11599,12 @@ export namespace AccountHolderUpdateResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -11846,9 +11915,12 @@ export namespace AccountHolderUpdateResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -12281,9 +12353,12 @@ export namespace AccountHolderListResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -12885,9 +12960,12 @@ export namespace AccountHolderListResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -13570,9 +13648,12 @@ export namespace AccountHolderListResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -14174,9 +14255,12 @@ export namespace AccountHolderListResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -14537,9 +14621,12 @@ export namespace AccountHolderListResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -15145,9 +15232,12 @@ export namespace AccountHolderListResponse {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -15459,9 +15549,12 @@ export namespace AccountHolderListResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -15772,9 +15865,12 @@ export namespace AccountHolderListResponse {
       line_2: string | null;
 
       /**
-       * Postal or ZIP code.
+       * Postal or ZIP code. Null when none was given for a country without postal codes:
+       * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+       * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+       * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
        */
-      postal_code: string;
+      postal_code: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -15867,11 +15963,14 @@ export namespace AccountHolderCreateParams {
     /**
      * Residential address of the account holder. **US address** requires
      * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-     * other country and allows `state` to be null.
+     * other country with postal codes, requires `postal_code` and allows `state` to be
+     * null. **Address without postal code** accepts a country without postal codes and
+     * allows `postal_code` and `state` to be omitted or null.
      */
     residential_address:
       | V1UsBeneficiaryData.V1UsResidentialAddressRequest
-      | V1UsBeneficiaryData.V1NonUsResidentialAddressRequest;
+      | V1UsBeneficiaryData.V1NonUsResidentialAddressRequest
+      | V1UsBeneficiaryData.V1NoPostalCodeResidentialAddressRequest;
   }
 
   export namespace V1UsBeneficiaryData {
@@ -15934,86 +16033,60 @@ export namespace AccountHolderCreateParams {
         | 'DZ'
         | 'AS'
         | 'AD'
-        | 'AO'
         | 'AI'
-        | 'AQ'
-        | 'AG'
         | 'AR'
         | 'AM'
-        | 'AW'
         | 'AU'
         | 'AT'
         | 'AZ'
-        | 'BS'
         | 'BH'
         | 'BD'
         | 'BB'
         | 'BY'
         | 'BE'
-        | 'BZ'
-        | 'BJ'
         | 'BM'
         | 'BT'
-        | 'BO'
         | 'BA'
-        | 'BW'
-        | 'BV'
         | 'BR'
         | 'IO'
         | 'BN'
         | 'BG'
-        | 'BF'
-        | 'BI'
         | 'KH'
-        | 'CM'
         | 'CA'
         | 'CV'
         | 'KY'
-        | 'CF'
-        | 'TD'
         | 'CL'
         | 'CN'
         | 'CX'
         | 'CC'
         | 'CO'
-        | 'KM'
-        | 'CG'
         | 'CD'
-        | 'CK'
         | 'CR'
-        | 'CI'
         | 'HR'
         | 'CU'
         | 'CY'
         | 'CZ'
         | 'DK'
         | 'DJ'
-        | 'DM'
         | 'DO'
         | 'EC'
         | 'EG'
         | 'SV'
-        | 'GQ'
-        | 'ER'
         | 'EE'
         | 'ET'
         | 'FK'
         | 'FO'
-        | 'FJ'
         | 'FI'
         | 'FR'
         | 'GF'
         | 'PF'
         | 'TF'
-        | 'GA'
-        | 'GM'
         | 'GE'
         | 'DE'
         | 'GH'
         | 'GI'
         | 'GR'
         | 'GL'
-        | 'GD'
         | 'GP'
         | 'GU'
         | 'GT'
@@ -16024,7 +16097,6 @@ export namespace AccountHolderCreateParams {
         | 'HM'
         | 'VA'
         | 'HN'
-        | 'HK'
         | 'HU'
         | 'IS'
         | 'IN'
@@ -16034,13 +16106,11 @@ export namespace AccountHolderCreateParams {
         | 'IE'
         | 'IL'
         | 'IT'
-        | 'JM'
         | 'JP'
         | 'JO'
         | 'KZ'
         | 'KE'
         | 'KI'
-        | 'KP'
         | 'KR'
         | 'KW'
         | 'KG'
@@ -16049,20 +16119,16 @@ export namespace AccountHolderCreateParams {
         | 'LB'
         | 'LS'
         | 'LR'
-        | 'LY'
         | 'LI'
         | 'LT'
         | 'LU'
-        | 'MO'
         | 'MG'
         | 'MW'
         | 'MY'
         | 'MV'
-        | 'ML'
         | 'MT'
         | 'MH'
         | 'MQ'
-        | 'MR'
         | 'MU'
         | 'YT'
         | 'MX'
@@ -16101,11 +16167,9 @@ export namespace AccountHolderCreateParams {
         | 'PL'
         | 'PT'
         | 'PR'
-        | 'QA'
         | 'RE'
         | 'RO'
         | 'RU'
-        | 'RW'
         | 'SH'
         | 'KN'
         | 'LC'
@@ -16113,61 +16177,42 @@ export namespace AccountHolderCreateParams {
         | 'VC'
         | 'WS'
         | 'SM'
-        | 'ST'
         | 'SA'
         | 'SN'
-        | 'SC'
-        | 'SL'
         | 'SG'
         | 'SK'
         | 'SI'
-        | 'SB'
-        | 'SO'
         | 'ZA'
         | 'GS'
         | 'ES'
         | 'LK'
         | 'SD'
-        | 'SR'
         | 'SJ'
         | 'SZ'
         | 'SE'
         | 'CH'
-        | 'SY'
         | 'TW'
         | 'TJ'
         | 'TZ'
         | 'TH'
         | 'TL'
-        | 'TG'
-        | 'TK'
-        | 'TO'
         | 'TT'
         | 'TN'
         | 'TR'
         | 'TM'
         | 'TC'
-        | 'TV'
-        | 'UG'
         | 'UA'
-        | 'AE'
         | 'GB'
-        | 'UM'
         | 'UY'
         | 'UZ'
-        | 'VU'
         | 'VE'
         | 'VN'
         | 'VG'
         | 'VI'
         | 'WF'
         | 'EH'
-        | 'YE'
         | 'ZM'
-        | 'ZW'
         | 'AX'
-        | 'BQ'
-        | 'CW'
         | 'GG'
         | 'IM'
         | 'JE'
@@ -16175,8 +16220,6 @@ export namespace AccountHolderCreateParams {
         | 'BL'
         | 'MF'
         | 'RS'
-        | 'SX'
-        | 'SS'
         | 'XK';
 
       /**
@@ -16193,6 +16236,94 @@ export namespace AccountHolderCreateParams {
        * Secondary street address, or null if not recorded.
        */
       line_2?: string | null;
+
+      /**
+       * State, province, or region, or null if not recorded.
+       */
+      state?: string | null;
+    }
+
+    export interface V1NoPostalCodeResidentialAddressRequest {
+      /**
+       * City or locality.
+       */
+      city: string;
+
+      /**
+       * ISO 3166-1 alpha-2 code of a country without postal codes.
+       */
+      country_code:
+        | 'AE'
+        | 'AG'
+        | 'AO'
+        | 'AQ'
+        | 'AW'
+        | 'BF'
+        | 'BI'
+        | 'BJ'
+        | 'BO'
+        | 'BQ'
+        | 'BS'
+        | 'BV'
+        | 'BW'
+        | 'BZ'
+        | 'CF'
+        | 'CG'
+        | 'CI'
+        | 'CK'
+        | 'CM'
+        | 'CW'
+        | 'DM'
+        | 'ER'
+        | 'FJ'
+        | 'GA'
+        | 'GD'
+        | 'GM'
+        | 'GQ'
+        | 'HK'
+        | 'JM'
+        | 'KM'
+        | 'KP'
+        | 'LY'
+        | 'ML'
+        | 'MO'
+        | 'MR'
+        | 'QA'
+        | 'RW'
+        | 'SB'
+        | 'SC'
+        | 'SL'
+        | 'SO'
+        | 'SR'
+        | 'SS'
+        | 'ST'
+        | 'SX'
+        | 'SY'
+        | 'TD'
+        | 'TG'
+        | 'TK'
+        | 'TO'
+        | 'TV'
+        | 'UG'
+        | 'UM'
+        | 'VU'
+        | 'YE'
+        | 'ZW';
+
+      /**
+       * Primary street address.
+       */
+      line_1: string;
+
+      /**
+       * Secondary street address, or null if not recorded.
+       */
+      line_2?: string | null;
+
+      /**
+       * Postal code. May be omitted or null, because the country has no postal codes.
+       */
+      postal_code?: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -16474,11 +16605,14 @@ export namespace AccountHolderCreateParams {
     /**
      * Residential address of the account holder. **US address** requires
      * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-     * other country and allows `state` to be null.
+     * other country with postal codes, requires `postal_code` and allows `state` to be
+     * null. **Address without postal code** accepts a country without postal codes and
+     * allows `postal_code` and `state` to be omitted or null.
      */
     residential_address:
       | V1NonUsBeneficiaryData.V1UsResidentialAddressRequest
-      | V1NonUsBeneficiaryData.V1NonUsResidentialAddressRequest;
+      | V1NonUsBeneficiaryData.V1NonUsResidentialAddressRequest
+      | V1NonUsBeneficiaryData.V1NoPostalCodeResidentialAddressRequest;
   }
 
   export namespace V1NonUsBeneficiaryData {
@@ -16538,86 +16672,60 @@ export namespace AccountHolderCreateParams {
         | 'DZ'
         | 'AS'
         | 'AD'
-        | 'AO'
         | 'AI'
-        | 'AQ'
-        | 'AG'
         | 'AR'
         | 'AM'
-        | 'AW'
         | 'AU'
         | 'AT'
         | 'AZ'
-        | 'BS'
         | 'BH'
         | 'BD'
         | 'BB'
         | 'BY'
         | 'BE'
-        | 'BZ'
-        | 'BJ'
         | 'BM'
         | 'BT'
-        | 'BO'
         | 'BA'
-        | 'BW'
-        | 'BV'
         | 'BR'
         | 'IO'
         | 'BN'
         | 'BG'
-        | 'BF'
-        | 'BI'
         | 'KH'
-        | 'CM'
         | 'CA'
         | 'CV'
         | 'KY'
-        | 'CF'
-        | 'TD'
         | 'CL'
         | 'CN'
         | 'CX'
         | 'CC'
         | 'CO'
-        | 'KM'
-        | 'CG'
         | 'CD'
-        | 'CK'
         | 'CR'
-        | 'CI'
         | 'HR'
         | 'CU'
         | 'CY'
         | 'CZ'
         | 'DK'
         | 'DJ'
-        | 'DM'
         | 'DO'
         | 'EC'
         | 'EG'
         | 'SV'
-        | 'GQ'
-        | 'ER'
         | 'EE'
         | 'ET'
         | 'FK'
         | 'FO'
-        | 'FJ'
         | 'FI'
         | 'FR'
         | 'GF'
         | 'PF'
         | 'TF'
-        | 'GA'
-        | 'GM'
         | 'GE'
         | 'DE'
         | 'GH'
         | 'GI'
         | 'GR'
         | 'GL'
-        | 'GD'
         | 'GP'
         | 'GU'
         | 'GT'
@@ -16628,7 +16736,6 @@ export namespace AccountHolderCreateParams {
         | 'HM'
         | 'VA'
         | 'HN'
-        | 'HK'
         | 'HU'
         | 'IS'
         | 'IN'
@@ -16638,13 +16745,11 @@ export namespace AccountHolderCreateParams {
         | 'IE'
         | 'IL'
         | 'IT'
-        | 'JM'
         | 'JP'
         | 'JO'
         | 'KZ'
         | 'KE'
         | 'KI'
-        | 'KP'
         | 'KR'
         | 'KW'
         | 'KG'
@@ -16653,20 +16758,16 @@ export namespace AccountHolderCreateParams {
         | 'LB'
         | 'LS'
         | 'LR'
-        | 'LY'
         | 'LI'
         | 'LT'
         | 'LU'
-        | 'MO'
         | 'MG'
         | 'MW'
         | 'MY'
         | 'MV'
-        | 'ML'
         | 'MT'
         | 'MH'
         | 'MQ'
-        | 'MR'
         | 'MU'
         | 'YT'
         | 'MX'
@@ -16705,11 +16806,9 @@ export namespace AccountHolderCreateParams {
         | 'PL'
         | 'PT'
         | 'PR'
-        | 'QA'
         | 'RE'
         | 'RO'
         | 'RU'
-        | 'RW'
         | 'SH'
         | 'KN'
         | 'LC'
@@ -16717,61 +16816,42 @@ export namespace AccountHolderCreateParams {
         | 'VC'
         | 'WS'
         | 'SM'
-        | 'ST'
         | 'SA'
         | 'SN'
-        | 'SC'
-        | 'SL'
         | 'SG'
         | 'SK'
         | 'SI'
-        | 'SB'
-        | 'SO'
         | 'ZA'
         | 'GS'
         | 'ES'
         | 'LK'
         | 'SD'
-        | 'SR'
         | 'SJ'
         | 'SZ'
         | 'SE'
         | 'CH'
-        | 'SY'
         | 'TW'
         | 'TJ'
         | 'TZ'
         | 'TH'
         | 'TL'
-        | 'TG'
-        | 'TK'
-        | 'TO'
         | 'TT'
         | 'TN'
         | 'TR'
         | 'TM'
         | 'TC'
-        | 'TV'
-        | 'UG'
         | 'UA'
-        | 'AE'
         | 'GB'
-        | 'UM'
         | 'UY'
         | 'UZ'
-        | 'VU'
         | 'VE'
         | 'VN'
         | 'VG'
         | 'VI'
         | 'WF'
         | 'EH'
-        | 'YE'
         | 'ZM'
-        | 'ZW'
         | 'AX'
-        | 'BQ'
-        | 'CW'
         | 'GG'
         | 'IM'
         | 'JE'
@@ -16779,8 +16859,6 @@ export namespace AccountHolderCreateParams {
         | 'BL'
         | 'MF'
         | 'RS'
-        | 'SX'
-        | 'SS'
         | 'XK';
 
       /**
@@ -16797,6 +16875,94 @@ export namespace AccountHolderCreateParams {
        * Secondary street address, or null if not recorded.
        */
       line_2?: string | null;
+
+      /**
+       * State, province, or region, or null if not recorded.
+       */
+      state?: string | null;
+    }
+
+    export interface V1NoPostalCodeResidentialAddressRequest {
+      /**
+       * City or locality.
+       */
+      city: string;
+
+      /**
+       * ISO 3166-1 alpha-2 code of a country without postal codes.
+       */
+      country_code:
+        | 'AE'
+        | 'AG'
+        | 'AO'
+        | 'AQ'
+        | 'AW'
+        | 'BF'
+        | 'BI'
+        | 'BJ'
+        | 'BO'
+        | 'BQ'
+        | 'BS'
+        | 'BV'
+        | 'BW'
+        | 'BZ'
+        | 'CF'
+        | 'CG'
+        | 'CI'
+        | 'CK'
+        | 'CM'
+        | 'CW'
+        | 'DM'
+        | 'ER'
+        | 'FJ'
+        | 'GA'
+        | 'GD'
+        | 'GM'
+        | 'GQ'
+        | 'HK'
+        | 'JM'
+        | 'KM'
+        | 'KP'
+        | 'LY'
+        | 'ML'
+        | 'MO'
+        | 'MR'
+        | 'QA'
+        | 'RW'
+        | 'SB'
+        | 'SC'
+        | 'SL'
+        | 'SO'
+        | 'SR'
+        | 'SS'
+        | 'ST'
+        | 'SX'
+        | 'SY'
+        | 'TD'
+        | 'TG'
+        | 'TK'
+        | 'TO'
+        | 'TV'
+        | 'UG'
+        | 'UM'
+        | 'VU'
+        | 'YE'
+        | 'ZW';
+
+      /**
+       * Primary street address.
+       */
+      line_1: string;
+
+      /**
+       * Secondary street address, or null if not recorded.
+       */
+      line_2?: string | null;
+
+      /**
+       * Postal code. May be omitted or null, because the country has no postal codes.
+       */
+      postal_code?: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -17083,20 +17249,26 @@ export namespace AccountHolderCreateParams {
     /**
      * Physical operating address of the business. **US address** requires
      * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-     * other country and allows `state` to be null.
+     * other country with postal codes, requires `postal_code` and allows `state` to be
+     * null. **Address without postal code** accepts a country without postal codes and
+     * allows `postal_code` and `state` to be omitted or null.
      */
     physical_address:
       | V1BusinessBeneficiaryData.V1UsResidentialAddressRequest
-      | V1BusinessBeneficiaryData.V1NonUsResidentialAddressRequest;
+      | V1BusinessBeneficiaryData.V1NonUsResidentialAddressRequest
+      | V1BusinessBeneficiaryData.V1NoPostalCodeResidentialAddressRequest;
 
     /**
      * Registered legal address of the business. **US address** requires
      * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-     * other country and allows `state` to be null.
+     * other country with postal codes, requires `postal_code` and allows `state` to be
+     * null. **Address without postal code** accepts a country without postal codes and
+     * allows `postal_code` and `state` to be omitted or null.
      */
     registered_address:
       | V1BusinessBeneficiaryData.V1UsResidentialAddressRequest
-      | V1BusinessBeneficiaryData.V1NonUsResidentialAddressRequest;
+      | V1BusinessBeneficiaryData.V1NonUsResidentialAddressRequest
+      | V1BusinessBeneficiaryData.V1NoPostalCodeResidentialAddressRequest;
 
     /**
      * Business registration number: type "ein" (Employer Identification Number, format
@@ -17151,11 +17323,14 @@ export namespace AccountHolderCreateParams {
       /**
        * Residential address of the account holder. **US address** requires
        * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-       * other country and allows `state` to be null.
+       * other country with postal codes, requires `postal_code` and allows `state` to be
+       * null. **Address without postal code** accepts a country without postal codes and
+       * allows `postal_code` and `state` to be omitted or null.
        */
       residential_address:
         | V1UsBeneficiaryData.V1UsResidentialAddressRequest
-        | V1UsBeneficiaryData.V1NonUsResidentialAddressRequest;
+        | V1UsBeneficiaryData.V1NonUsResidentialAddressRequest
+        | V1UsBeneficiaryData.V1NoPostalCodeResidentialAddressRequest;
     }
 
     export namespace V1UsBeneficiaryData {
@@ -17218,86 +17393,60 @@ export namespace AccountHolderCreateParams {
           | 'DZ'
           | 'AS'
           | 'AD'
-          | 'AO'
           | 'AI'
-          | 'AQ'
-          | 'AG'
           | 'AR'
           | 'AM'
-          | 'AW'
           | 'AU'
           | 'AT'
           | 'AZ'
-          | 'BS'
           | 'BH'
           | 'BD'
           | 'BB'
           | 'BY'
           | 'BE'
-          | 'BZ'
-          | 'BJ'
           | 'BM'
           | 'BT'
-          | 'BO'
           | 'BA'
-          | 'BW'
-          | 'BV'
           | 'BR'
           | 'IO'
           | 'BN'
           | 'BG'
-          | 'BF'
-          | 'BI'
           | 'KH'
-          | 'CM'
           | 'CA'
           | 'CV'
           | 'KY'
-          | 'CF'
-          | 'TD'
           | 'CL'
           | 'CN'
           | 'CX'
           | 'CC'
           | 'CO'
-          | 'KM'
-          | 'CG'
           | 'CD'
-          | 'CK'
           | 'CR'
-          | 'CI'
           | 'HR'
           | 'CU'
           | 'CY'
           | 'CZ'
           | 'DK'
           | 'DJ'
-          | 'DM'
           | 'DO'
           | 'EC'
           | 'EG'
           | 'SV'
-          | 'GQ'
-          | 'ER'
           | 'EE'
           | 'ET'
           | 'FK'
           | 'FO'
-          | 'FJ'
           | 'FI'
           | 'FR'
           | 'GF'
           | 'PF'
           | 'TF'
-          | 'GA'
-          | 'GM'
           | 'GE'
           | 'DE'
           | 'GH'
           | 'GI'
           | 'GR'
           | 'GL'
-          | 'GD'
           | 'GP'
           | 'GU'
           | 'GT'
@@ -17308,7 +17457,6 @@ export namespace AccountHolderCreateParams {
           | 'HM'
           | 'VA'
           | 'HN'
-          | 'HK'
           | 'HU'
           | 'IS'
           | 'IN'
@@ -17318,13 +17466,11 @@ export namespace AccountHolderCreateParams {
           | 'IE'
           | 'IL'
           | 'IT'
-          | 'JM'
           | 'JP'
           | 'JO'
           | 'KZ'
           | 'KE'
           | 'KI'
-          | 'KP'
           | 'KR'
           | 'KW'
           | 'KG'
@@ -17333,20 +17479,16 @@ export namespace AccountHolderCreateParams {
           | 'LB'
           | 'LS'
           | 'LR'
-          | 'LY'
           | 'LI'
           | 'LT'
           | 'LU'
-          | 'MO'
           | 'MG'
           | 'MW'
           | 'MY'
           | 'MV'
-          | 'ML'
           | 'MT'
           | 'MH'
           | 'MQ'
-          | 'MR'
           | 'MU'
           | 'YT'
           | 'MX'
@@ -17385,11 +17527,9 @@ export namespace AccountHolderCreateParams {
           | 'PL'
           | 'PT'
           | 'PR'
-          | 'QA'
           | 'RE'
           | 'RO'
           | 'RU'
-          | 'RW'
           | 'SH'
           | 'KN'
           | 'LC'
@@ -17397,61 +17537,42 @@ export namespace AccountHolderCreateParams {
           | 'VC'
           | 'WS'
           | 'SM'
-          | 'ST'
           | 'SA'
           | 'SN'
-          | 'SC'
-          | 'SL'
           | 'SG'
           | 'SK'
           | 'SI'
-          | 'SB'
-          | 'SO'
           | 'ZA'
           | 'GS'
           | 'ES'
           | 'LK'
           | 'SD'
-          | 'SR'
           | 'SJ'
           | 'SZ'
           | 'SE'
           | 'CH'
-          | 'SY'
           | 'TW'
           | 'TJ'
           | 'TZ'
           | 'TH'
           | 'TL'
-          | 'TG'
-          | 'TK'
-          | 'TO'
           | 'TT'
           | 'TN'
           | 'TR'
           | 'TM'
           | 'TC'
-          | 'TV'
-          | 'UG'
           | 'UA'
-          | 'AE'
           | 'GB'
-          | 'UM'
           | 'UY'
           | 'UZ'
-          | 'VU'
           | 'VE'
           | 'VN'
           | 'VG'
           | 'VI'
           | 'WF'
           | 'EH'
-          | 'YE'
           | 'ZM'
-          | 'ZW'
           | 'AX'
-          | 'BQ'
-          | 'CW'
           | 'GG'
           | 'IM'
           | 'JE'
@@ -17459,8 +17580,6 @@ export namespace AccountHolderCreateParams {
           | 'BL'
           | 'MF'
           | 'RS'
-          | 'SX'
-          | 'SS'
           | 'XK';
 
         /**
@@ -17477,6 +17596,94 @@ export namespace AccountHolderCreateParams {
          * Secondary street address, or null if not recorded.
          */
         line_2?: string | null;
+
+        /**
+         * State, province, or region, or null if not recorded.
+         */
+        state?: string | null;
+      }
+
+      export interface V1NoPostalCodeResidentialAddressRequest {
+        /**
+         * City or locality.
+         */
+        city: string;
+
+        /**
+         * ISO 3166-1 alpha-2 code of a country without postal codes.
+         */
+        country_code:
+          | 'AE'
+          | 'AG'
+          | 'AO'
+          | 'AQ'
+          | 'AW'
+          | 'BF'
+          | 'BI'
+          | 'BJ'
+          | 'BO'
+          | 'BQ'
+          | 'BS'
+          | 'BV'
+          | 'BW'
+          | 'BZ'
+          | 'CF'
+          | 'CG'
+          | 'CI'
+          | 'CK'
+          | 'CM'
+          | 'CW'
+          | 'DM'
+          | 'ER'
+          | 'FJ'
+          | 'GA'
+          | 'GD'
+          | 'GM'
+          | 'GQ'
+          | 'HK'
+          | 'JM'
+          | 'KM'
+          | 'KP'
+          | 'LY'
+          | 'ML'
+          | 'MO'
+          | 'MR'
+          | 'QA'
+          | 'RW'
+          | 'SB'
+          | 'SC'
+          | 'SL'
+          | 'SO'
+          | 'SR'
+          | 'SS'
+          | 'ST'
+          | 'SX'
+          | 'SY'
+          | 'TD'
+          | 'TG'
+          | 'TK'
+          | 'TO'
+          | 'TV'
+          | 'UG'
+          | 'UM'
+          | 'VU'
+          | 'YE'
+          | 'ZW';
+
+        /**
+         * Primary street address.
+         */
+        line_1: string;
+
+        /**
+         * Secondary street address, or null if not recorded.
+         */
+        line_2?: string | null;
+
+        /**
+         * Postal code. May be omitted or null, because the country has no postal codes.
+         */
+        postal_code?: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -17758,11 +17965,14 @@ export namespace AccountHolderCreateParams {
       /**
        * Residential address of the account holder. **US address** requires
        * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-       * other country and allows `state` to be null.
+       * other country with postal codes, requires `postal_code` and allows `state` to be
+       * null. **Address without postal code** accepts a country without postal codes and
+       * allows `postal_code` and `state` to be omitted or null.
        */
       residential_address:
         | V1NonUsBeneficiaryData.V1UsResidentialAddressRequest
-        | V1NonUsBeneficiaryData.V1NonUsResidentialAddressRequest;
+        | V1NonUsBeneficiaryData.V1NonUsResidentialAddressRequest
+        | V1NonUsBeneficiaryData.V1NoPostalCodeResidentialAddressRequest;
     }
 
     export namespace V1NonUsBeneficiaryData {
@@ -17822,86 +18032,60 @@ export namespace AccountHolderCreateParams {
           | 'DZ'
           | 'AS'
           | 'AD'
-          | 'AO'
           | 'AI'
-          | 'AQ'
-          | 'AG'
           | 'AR'
           | 'AM'
-          | 'AW'
           | 'AU'
           | 'AT'
           | 'AZ'
-          | 'BS'
           | 'BH'
           | 'BD'
           | 'BB'
           | 'BY'
           | 'BE'
-          | 'BZ'
-          | 'BJ'
           | 'BM'
           | 'BT'
-          | 'BO'
           | 'BA'
-          | 'BW'
-          | 'BV'
           | 'BR'
           | 'IO'
           | 'BN'
           | 'BG'
-          | 'BF'
-          | 'BI'
           | 'KH'
-          | 'CM'
           | 'CA'
           | 'CV'
           | 'KY'
-          | 'CF'
-          | 'TD'
           | 'CL'
           | 'CN'
           | 'CX'
           | 'CC'
           | 'CO'
-          | 'KM'
-          | 'CG'
           | 'CD'
-          | 'CK'
           | 'CR'
-          | 'CI'
           | 'HR'
           | 'CU'
           | 'CY'
           | 'CZ'
           | 'DK'
           | 'DJ'
-          | 'DM'
           | 'DO'
           | 'EC'
           | 'EG'
           | 'SV'
-          | 'GQ'
-          | 'ER'
           | 'EE'
           | 'ET'
           | 'FK'
           | 'FO'
-          | 'FJ'
           | 'FI'
           | 'FR'
           | 'GF'
           | 'PF'
           | 'TF'
-          | 'GA'
-          | 'GM'
           | 'GE'
           | 'DE'
           | 'GH'
           | 'GI'
           | 'GR'
           | 'GL'
-          | 'GD'
           | 'GP'
           | 'GU'
           | 'GT'
@@ -17912,7 +18096,6 @@ export namespace AccountHolderCreateParams {
           | 'HM'
           | 'VA'
           | 'HN'
-          | 'HK'
           | 'HU'
           | 'IS'
           | 'IN'
@@ -17922,13 +18105,11 @@ export namespace AccountHolderCreateParams {
           | 'IE'
           | 'IL'
           | 'IT'
-          | 'JM'
           | 'JP'
           | 'JO'
           | 'KZ'
           | 'KE'
           | 'KI'
-          | 'KP'
           | 'KR'
           | 'KW'
           | 'KG'
@@ -17937,20 +18118,16 @@ export namespace AccountHolderCreateParams {
           | 'LB'
           | 'LS'
           | 'LR'
-          | 'LY'
           | 'LI'
           | 'LT'
           | 'LU'
-          | 'MO'
           | 'MG'
           | 'MW'
           | 'MY'
           | 'MV'
-          | 'ML'
           | 'MT'
           | 'MH'
           | 'MQ'
-          | 'MR'
           | 'MU'
           | 'YT'
           | 'MX'
@@ -17989,11 +18166,9 @@ export namespace AccountHolderCreateParams {
           | 'PL'
           | 'PT'
           | 'PR'
-          | 'QA'
           | 'RE'
           | 'RO'
           | 'RU'
-          | 'RW'
           | 'SH'
           | 'KN'
           | 'LC'
@@ -18001,61 +18176,42 @@ export namespace AccountHolderCreateParams {
           | 'VC'
           | 'WS'
           | 'SM'
-          | 'ST'
           | 'SA'
           | 'SN'
-          | 'SC'
-          | 'SL'
           | 'SG'
           | 'SK'
           | 'SI'
-          | 'SB'
-          | 'SO'
           | 'ZA'
           | 'GS'
           | 'ES'
           | 'LK'
           | 'SD'
-          | 'SR'
           | 'SJ'
           | 'SZ'
           | 'SE'
           | 'CH'
-          | 'SY'
           | 'TW'
           | 'TJ'
           | 'TZ'
           | 'TH'
           | 'TL'
-          | 'TG'
-          | 'TK'
-          | 'TO'
           | 'TT'
           | 'TN'
           | 'TR'
           | 'TM'
           | 'TC'
-          | 'TV'
-          | 'UG'
           | 'UA'
-          | 'AE'
           | 'GB'
-          | 'UM'
           | 'UY'
           | 'UZ'
-          | 'VU'
           | 'VE'
           | 'VN'
           | 'VG'
           | 'VI'
           | 'WF'
           | 'EH'
-          | 'YE'
           | 'ZM'
-          | 'ZW'
           | 'AX'
-          | 'BQ'
-          | 'CW'
           | 'GG'
           | 'IM'
           | 'JE'
@@ -18063,8 +18219,6 @@ export namespace AccountHolderCreateParams {
           | 'BL'
           | 'MF'
           | 'RS'
-          | 'SX'
-          | 'SS'
           | 'XK';
 
         /**
@@ -18081,6 +18235,94 @@ export namespace AccountHolderCreateParams {
          * Secondary street address, or null if not recorded.
          */
         line_2?: string | null;
+
+        /**
+         * State, province, or region, or null if not recorded.
+         */
+        state?: string | null;
+      }
+
+      export interface V1NoPostalCodeResidentialAddressRequest {
+        /**
+         * City or locality.
+         */
+        city: string;
+
+        /**
+         * ISO 3166-1 alpha-2 code of a country without postal codes.
+         */
+        country_code:
+          | 'AE'
+          | 'AG'
+          | 'AO'
+          | 'AQ'
+          | 'AW'
+          | 'BF'
+          | 'BI'
+          | 'BJ'
+          | 'BO'
+          | 'BQ'
+          | 'BS'
+          | 'BV'
+          | 'BW'
+          | 'BZ'
+          | 'CF'
+          | 'CG'
+          | 'CI'
+          | 'CK'
+          | 'CM'
+          | 'CW'
+          | 'DM'
+          | 'ER'
+          | 'FJ'
+          | 'GA'
+          | 'GD'
+          | 'GM'
+          | 'GQ'
+          | 'HK'
+          | 'JM'
+          | 'KM'
+          | 'KP'
+          | 'LY'
+          | 'ML'
+          | 'MO'
+          | 'MR'
+          | 'QA'
+          | 'RW'
+          | 'SB'
+          | 'SC'
+          | 'SL'
+          | 'SO'
+          | 'SR'
+          | 'SS'
+          | 'ST'
+          | 'SX'
+          | 'SY'
+          | 'TD'
+          | 'TG'
+          | 'TK'
+          | 'TO'
+          | 'TV'
+          | 'UG'
+          | 'UM'
+          | 'VU'
+          | 'YE'
+          | 'ZW';
+
+        /**
+         * Primary street address.
+         */
+        line_1: string;
+
+        /**
+         * Secondary street address, or null if not recorded.
+         */
+        line_2?: string | null;
+
+        /**
+         * Postal code. May be omitted or null, because the country has no postal codes.
+         */
+        postal_code?: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -18114,11 +18356,14 @@ export namespace AccountHolderCreateParams {
       /**
        * Residential address of the account holder. **US address** requires
        * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-       * other country and allows `state` to be null.
+       * other country with postal codes, requires `postal_code` and allows `state` to be
+       * null. **Address without postal code** accepts a country without postal codes and
+       * allows `postal_code` and `state` to be omitted or null.
        */
       residential_address:
         | UnionMember0.V1UsResidentialAddressRequest
-        | UnionMember0.V1NonUsResidentialAddressRequest;
+        | UnionMember0.V1NonUsResidentialAddressRequest
+        | UnionMember0.V1NoPostalCodeResidentialAddressRequest;
 
       /**
        * Role of the control person at the business (e.g., "CEO", "President", "Managing
@@ -18187,86 +18432,60 @@ export namespace AccountHolderCreateParams {
           | 'DZ'
           | 'AS'
           | 'AD'
-          | 'AO'
           | 'AI'
-          | 'AQ'
-          | 'AG'
           | 'AR'
           | 'AM'
-          | 'AW'
           | 'AU'
           | 'AT'
           | 'AZ'
-          | 'BS'
           | 'BH'
           | 'BD'
           | 'BB'
           | 'BY'
           | 'BE'
-          | 'BZ'
-          | 'BJ'
           | 'BM'
           | 'BT'
-          | 'BO'
           | 'BA'
-          | 'BW'
-          | 'BV'
           | 'BR'
           | 'IO'
           | 'BN'
           | 'BG'
-          | 'BF'
-          | 'BI'
           | 'KH'
-          | 'CM'
           | 'CA'
           | 'CV'
           | 'KY'
-          | 'CF'
-          | 'TD'
           | 'CL'
           | 'CN'
           | 'CX'
           | 'CC'
           | 'CO'
-          | 'KM'
-          | 'CG'
           | 'CD'
-          | 'CK'
           | 'CR'
-          | 'CI'
           | 'HR'
           | 'CU'
           | 'CY'
           | 'CZ'
           | 'DK'
           | 'DJ'
-          | 'DM'
           | 'DO'
           | 'EC'
           | 'EG'
           | 'SV'
-          | 'GQ'
-          | 'ER'
           | 'EE'
           | 'ET'
           | 'FK'
           | 'FO'
-          | 'FJ'
           | 'FI'
           | 'FR'
           | 'GF'
           | 'PF'
           | 'TF'
-          | 'GA'
-          | 'GM'
           | 'GE'
           | 'DE'
           | 'GH'
           | 'GI'
           | 'GR'
           | 'GL'
-          | 'GD'
           | 'GP'
           | 'GU'
           | 'GT'
@@ -18277,7 +18496,6 @@ export namespace AccountHolderCreateParams {
           | 'HM'
           | 'VA'
           | 'HN'
-          | 'HK'
           | 'HU'
           | 'IS'
           | 'IN'
@@ -18287,13 +18505,11 @@ export namespace AccountHolderCreateParams {
           | 'IE'
           | 'IL'
           | 'IT'
-          | 'JM'
           | 'JP'
           | 'JO'
           | 'KZ'
           | 'KE'
           | 'KI'
-          | 'KP'
           | 'KR'
           | 'KW'
           | 'KG'
@@ -18302,20 +18518,16 @@ export namespace AccountHolderCreateParams {
           | 'LB'
           | 'LS'
           | 'LR'
-          | 'LY'
           | 'LI'
           | 'LT'
           | 'LU'
-          | 'MO'
           | 'MG'
           | 'MW'
           | 'MY'
           | 'MV'
-          | 'ML'
           | 'MT'
           | 'MH'
           | 'MQ'
-          | 'MR'
           | 'MU'
           | 'YT'
           | 'MX'
@@ -18354,11 +18566,9 @@ export namespace AccountHolderCreateParams {
           | 'PL'
           | 'PT'
           | 'PR'
-          | 'QA'
           | 'RE'
           | 'RO'
           | 'RU'
-          | 'RW'
           | 'SH'
           | 'KN'
           | 'LC'
@@ -18366,61 +18576,42 @@ export namespace AccountHolderCreateParams {
           | 'VC'
           | 'WS'
           | 'SM'
-          | 'ST'
           | 'SA'
           | 'SN'
-          | 'SC'
-          | 'SL'
           | 'SG'
           | 'SK'
           | 'SI'
-          | 'SB'
-          | 'SO'
           | 'ZA'
           | 'GS'
           | 'ES'
           | 'LK'
           | 'SD'
-          | 'SR'
           | 'SJ'
           | 'SZ'
           | 'SE'
           | 'CH'
-          | 'SY'
           | 'TW'
           | 'TJ'
           | 'TZ'
           | 'TH'
           | 'TL'
-          | 'TG'
-          | 'TK'
-          | 'TO'
           | 'TT'
           | 'TN'
           | 'TR'
           | 'TM'
           | 'TC'
-          | 'TV'
-          | 'UG'
           | 'UA'
-          | 'AE'
           | 'GB'
-          | 'UM'
           | 'UY'
           | 'UZ'
-          | 'VU'
           | 'VE'
           | 'VN'
           | 'VG'
           | 'VI'
           | 'WF'
           | 'EH'
-          | 'YE'
           | 'ZM'
-          | 'ZW'
           | 'AX'
-          | 'BQ'
-          | 'CW'
           | 'GG'
           | 'IM'
           | 'JE'
@@ -18428,8 +18619,6 @@ export namespace AccountHolderCreateParams {
           | 'BL'
           | 'MF'
           | 'RS'
-          | 'SX'
-          | 'SS'
           | 'XK';
 
         /**
@@ -18446,6 +18635,94 @@ export namespace AccountHolderCreateParams {
          * Secondary street address, or null if not recorded.
          */
         line_2?: string | null;
+
+        /**
+         * State, province, or region, or null if not recorded.
+         */
+        state?: string | null;
+      }
+
+      export interface V1NoPostalCodeResidentialAddressRequest {
+        /**
+         * City or locality.
+         */
+        city: string;
+
+        /**
+         * ISO 3166-1 alpha-2 code of a country without postal codes.
+         */
+        country_code:
+          | 'AE'
+          | 'AG'
+          | 'AO'
+          | 'AQ'
+          | 'AW'
+          | 'BF'
+          | 'BI'
+          | 'BJ'
+          | 'BO'
+          | 'BQ'
+          | 'BS'
+          | 'BV'
+          | 'BW'
+          | 'BZ'
+          | 'CF'
+          | 'CG'
+          | 'CI'
+          | 'CK'
+          | 'CM'
+          | 'CW'
+          | 'DM'
+          | 'ER'
+          | 'FJ'
+          | 'GA'
+          | 'GD'
+          | 'GM'
+          | 'GQ'
+          | 'HK'
+          | 'JM'
+          | 'KM'
+          | 'KP'
+          | 'LY'
+          | 'ML'
+          | 'MO'
+          | 'MR'
+          | 'QA'
+          | 'RW'
+          | 'SB'
+          | 'SC'
+          | 'SL'
+          | 'SO'
+          | 'SR'
+          | 'SS'
+          | 'ST'
+          | 'SX'
+          | 'SY'
+          | 'TD'
+          | 'TG'
+          | 'TK'
+          | 'TO'
+          | 'TV'
+          | 'UG'
+          | 'UM'
+          | 'VU'
+          | 'YE'
+          | 'ZW';
+
+        /**
+         * Primary street address.
+         */
+        line_1: string;
+
+        /**
+         * Secondary street address, or null if not recorded.
+         */
+        line_2?: string | null;
+
+        /**
+         * Postal code. May be omitted or null, because the country has no postal codes.
+         */
+        postal_code?: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -18727,11 +19004,14 @@ export namespace AccountHolderCreateParams {
       /**
        * Residential address of the account holder. **US address** requires
        * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-       * other country and allows `state` to be null.
+       * other country with postal codes, requires `postal_code` and allows `state` to be
+       * null. **Address without postal code** accepts a country without postal codes and
+       * allows `postal_code` and `state` to be omitted or null.
        */
       residential_address:
         | UnionMember1.V1UsResidentialAddressRequest
-        | UnionMember1.V1NonUsResidentialAddressRequest;
+        | UnionMember1.V1NonUsResidentialAddressRequest
+        | UnionMember1.V1NoPostalCodeResidentialAddressRequest;
 
       /**
        * Role of the control person at the business (e.g., "CEO", "President", "Managing
@@ -18797,86 +19077,60 @@ export namespace AccountHolderCreateParams {
           | 'DZ'
           | 'AS'
           | 'AD'
-          | 'AO'
           | 'AI'
-          | 'AQ'
-          | 'AG'
           | 'AR'
           | 'AM'
-          | 'AW'
           | 'AU'
           | 'AT'
           | 'AZ'
-          | 'BS'
           | 'BH'
           | 'BD'
           | 'BB'
           | 'BY'
           | 'BE'
-          | 'BZ'
-          | 'BJ'
           | 'BM'
           | 'BT'
-          | 'BO'
           | 'BA'
-          | 'BW'
-          | 'BV'
           | 'BR'
           | 'IO'
           | 'BN'
           | 'BG'
-          | 'BF'
-          | 'BI'
           | 'KH'
-          | 'CM'
           | 'CA'
           | 'CV'
           | 'KY'
-          | 'CF'
-          | 'TD'
           | 'CL'
           | 'CN'
           | 'CX'
           | 'CC'
           | 'CO'
-          | 'KM'
-          | 'CG'
           | 'CD'
-          | 'CK'
           | 'CR'
-          | 'CI'
           | 'HR'
           | 'CU'
           | 'CY'
           | 'CZ'
           | 'DK'
           | 'DJ'
-          | 'DM'
           | 'DO'
           | 'EC'
           | 'EG'
           | 'SV'
-          | 'GQ'
-          | 'ER'
           | 'EE'
           | 'ET'
           | 'FK'
           | 'FO'
-          | 'FJ'
           | 'FI'
           | 'FR'
           | 'GF'
           | 'PF'
           | 'TF'
-          | 'GA'
-          | 'GM'
           | 'GE'
           | 'DE'
           | 'GH'
           | 'GI'
           | 'GR'
           | 'GL'
-          | 'GD'
           | 'GP'
           | 'GU'
           | 'GT'
@@ -18887,7 +19141,6 @@ export namespace AccountHolderCreateParams {
           | 'HM'
           | 'VA'
           | 'HN'
-          | 'HK'
           | 'HU'
           | 'IS'
           | 'IN'
@@ -18897,13 +19150,11 @@ export namespace AccountHolderCreateParams {
           | 'IE'
           | 'IL'
           | 'IT'
-          | 'JM'
           | 'JP'
           | 'JO'
           | 'KZ'
           | 'KE'
           | 'KI'
-          | 'KP'
           | 'KR'
           | 'KW'
           | 'KG'
@@ -18912,20 +19163,16 @@ export namespace AccountHolderCreateParams {
           | 'LB'
           | 'LS'
           | 'LR'
-          | 'LY'
           | 'LI'
           | 'LT'
           | 'LU'
-          | 'MO'
           | 'MG'
           | 'MW'
           | 'MY'
           | 'MV'
-          | 'ML'
           | 'MT'
           | 'MH'
           | 'MQ'
-          | 'MR'
           | 'MU'
           | 'YT'
           | 'MX'
@@ -18964,11 +19211,9 @@ export namespace AccountHolderCreateParams {
           | 'PL'
           | 'PT'
           | 'PR'
-          | 'QA'
           | 'RE'
           | 'RO'
           | 'RU'
-          | 'RW'
           | 'SH'
           | 'KN'
           | 'LC'
@@ -18976,61 +19221,42 @@ export namespace AccountHolderCreateParams {
           | 'VC'
           | 'WS'
           | 'SM'
-          | 'ST'
           | 'SA'
           | 'SN'
-          | 'SC'
-          | 'SL'
           | 'SG'
           | 'SK'
           | 'SI'
-          | 'SB'
-          | 'SO'
           | 'ZA'
           | 'GS'
           | 'ES'
           | 'LK'
           | 'SD'
-          | 'SR'
           | 'SJ'
           | 'SZ'
           | 'SE'
           | 'CH'
-          | 'SY'
           | 'TW'
           | 'TJ'
           | 'TZ'
           | 'TH'
           | 'TL'
-          | 'TG'
-          | 'TK'
-          | 'TO'
           | 'TT'
           | 'TN'
           | 'TR'
           | 'TM'
           | 'TC'
-          | 'TV'
-          | 'UG'
           | 'UA'
-          | 'AE'
           | 'GB'
-          | 'UM'
           | 'UY'
           | 'UZ'
-          | 'VU'
           | 'VE'
           | 'VN'
           | 'VG'
           | 'VI'
           | 'WF'
           | 'EH'
-          | 'YE'
           | 'ZM'
-          | 'ZW'
           | 'AX'
-          | 'BQ'
-          | 'CW'
           | 'GG'
           | 'IM'
           | 'JE'
@@ -19038,8 +19264,6 @@ export namespace AccountHolderCreateParams {
           | 'BL'
           | 'MF'
           | 'RS'
-          | 'SX'
-          | 'SS'
           | 'XK';
 
         /**
@@ -19056,6 +19280,94 @@ export namespace AccountHolderCreateParams {
          * Secondary street address, or null if not recorded.
          */
         line_2?: string | null;
+
+        /**
+         * State, province, or region, or null if not recorded.
+         */
+        state?: string | null;
+      }
+
+      export interface V1NoPostalCodeResidentialAddressRequest {
+        /**
+         * City or locality.
+         */
+        city: string;
+
+        /**
+         * ISO 3166-1 alpha-2 code of a country without postal codes.
+         */
+        country_code:
+          | 'AE'
+          | 'AG'
+          | 'AO'
+          | 'AQ'
+          | 'AW'
+          | 'BF'
+          | 'BI'
+          | 'BJ'
+          | 'BO'
+          | 'BQ'
+          | 'BS'
+          | 'BV'
+          | 'BW'
+          | 'BZ'
+          | 'CF'
+          | 'CG'
+          | 'CI'
+          | 'CK'
+          | 'CM'
+          | 'CW'
+          | 'DM'
+          | 'ER'
+          | 'FJ'
+          | 'GA'
+          | 'GD'
+          | 'GM'
+          | 'GQ'
+          | 'HK'
+          | 'JM'
+          | 'KM'
+          | 'KP'
+          | 'LY'
+          | 'ML'
+          | 'MO'
+          | 'MR'
+          | 'QA'
+          | 'RW'
+          | 'SB'
+          | 'SC'
+          | 'SL'
+          | 'SO'
+          | 'SR'
+          | 'SS'
+          | 'ST'
+          | 'SX'
+          | 'SY'
+          | 'TD'
+          | 'TG'
+          | 'TK'
+          | 'TO'
+          | 'TV'
+          | 'UG'
+          | 'UM'
+          | 'VU'
+          | 'YE'
+          | 'ZW';
+
+        /**
+         * Primary street address.
+         */
+        line_1: string;
+
+        /**
+         * Secondary street address, or null if not recorded.
+         */
+        line_2?: string | null;
+
+        /**
+         * Postal code. May be omitted or null, because the country has no postal codes.
+         */
+        postal_code?: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -19111,86 +19423,60 @@ export namespace AccountHolderCreateParams {
         | 'DZ'
         | 'AS'
         | 'AD'
-        | 'AO'
         | 'AI'
-        | 'AQ'
-        | 'AG'
         | 'AR'
         | 'AM'
-        | 'AW'
         | 'AU'
         | 'AT'
         | 'AZ'
-        | 'BS'
         | 'BH'
         | 'BD'
         | 'BB'
         | 'BY'
         | 'BE'
-        | 'BZ'
-        | 'BJ'
         | 'BM'
         | 'BT'
-        | 'BO'
         | 'BA'
-        | 'BW'
-        | 'BV'
         | 'BR'
         | 'IO'
         | 'BN'
         | 'BG'
-        | 'BF'
-        | 'BI'
         | 'KH'
-        | 'CM'
         | 'CA'
         | 'CV'
         | 'KY'
-        | 'CF'
-        | 'TD'
         | 'CL'
         | 'CN'
         | 'CX'
         | 'CC'
         | 'CO'
-        | 'KM'
-        | 'CG'
         | 'CD'
-        | 'CK'
         | 'CR'
-        | 'CI'
         | 'HR'
         | 'CU'
         | 'CY'
         | 'CZ'
         | 'DK'
         | 'DJ'
-        | 'DM'
         | 'DO'
         | 'EC'
         | 'EG'
         | 'SV'
-        | 'GQ'
-        | 'ER'
         | 'EE'
         | 'ET'
         | 'FK'
         | 'FO'
-        | 'FJ'
         | 'FI'
         | 'FR'
         | 'GF'
         | 'PF'
         | 'TF'
-        | 'GA'
-        | 'GM'
         | 'GE'
         | 'DE'
         | 'GH'
         | 'GI'
         | 'GR'
         | 'GL'
-        | 'GD'
         | 'GP'
         | 'GU'
         | 'GT'
@@ -19201,7 +19487,6 @@ export namespace AccountHolderCreateParams {
         | 'HM'
         | 'VA'
         | 'HN'
-        | 'HK'
         | 'HU'
         | 'IS'
         | 'IN'
@@ -19211,13 +19496,11 @@ export namespace AccountHolderCreateParams {
         | 'IE'
         | 'IL'
         | 'IT'
-        | 'JM'
         | 'JP'
         | 'JO'
         | 'KZ'
         | 'KE'
         | 'KI'
-        | 'KP'
         | 'KR'
         | 'KW'
         | 'KG'
@@ -19226,20 +19509,16 @@ export namespace AccountHolderCreateParams {
         | 'LB'
         | 'LS'
         | 'LR'
-        | 'LY'
         | 'LI'
         | 'LT'
         | 'LU'
-        | 'MO'
         | 'MG'
         | 'MW'
         | 'MY'
         | 'MV'
-        | 'ML'
         | 'MT'
         | 'MH'
         | 'MQ'
-        | 'MR'
         | 'MU'
         | 'YT'
         | 'MX'
@@ -19278,11 +19557,9 @@ export namespace AccountHolderCreateParams {
         | 'PL'
         | 'PT'
         | 'PR'
-        | 'QA'
         | 'RE'
         | 'RO'
         | 'RU'
-        | 'RW'
         | 'SH'
         | 'KN'
         | 'LC'
@@ -19290,61 +19567,42 @@ export namespace AccountHolderCreateParams {
         | 'VC'
         | 'WS'
         | 'SM'
-        | 'ST'
         | 'SA'
         | 'SN'
-        | 'SC'
-        | 'SL'
         | 'SG'
         | 'SK'
         | 'SI'
-        | 'SB'
-        | 'SO'
         | 'ZA'
         | 'GS'
         | 'ES'
         | 'LK'
         | 'SD'
-        | 'SR'
         | 'SJ'
         | 'SZ'
         | 'SE'
         | 'CH'
-        | 'SY'
         | 'TW'
         | 'TJ'
         | 'TZ'
         | 'TH'
         | 'TL'
-        | 'TG'
-        | 'TK'
-        | 'TO'
         | 'TT'
         | 'TN'
         | 'TR'
         | 'TM'
         | 'TC'
-        | 'TV'
-        | 'UG'
         | 'UA'
-        | 'AE'
         | 'GB'
-        | 'UM'
         | 'UY'
         | 'UZ'
-        | 'VU'
         | 'VE'
         | 'VN'
         | 'VG'
         | 'VI'
         | 'WF'
         | 'EH'
-        | 'YE'
         | 'ZM'
-        | 'ZW'
         | 'AX'
-        | 'BQ'
-        | 'CW'
         | 'GG'
         | 'IM'
         | 'JE'
@@ -19352,8 +19610,6 @@ export namespace AccountHolderCreateParams {
         | 'BL'
         | 'MF'
         | 'RS'
-        | 'SX'
-        | 'SS'
         | 'XK';
 
       /**
@@ -19370,6 +19626,94 @@ export namespace AccountHolderCreateParams {
        * Secondary street address, or null if not recorded.
        */
       line_2?: string | null;
+
+      /**
+       * State, province, or region, or null if not recorded.
+       */
+      state?: string | null;
+    }
+
+    export interface V1NoPostalCodeResidentialAddressRequest {
+      /**
+       * City or locality.
+       */
+      city: string;
+
+      /**
+       * ISO 3166-1 alpha-2 code of a country without postal codes.
+       */
+      country_code:
+        | 'AE'
+        | 'AG'
+        | 'AO'
+        | 'AQ'
+        | 'AW'
+        | 'BF'
+        | 'BI'
+        | 'BJ'
+        | 'BO'
+        | 'BQ'
+        | 'BS'
+        | 'BV'
+        | 'BW'
+        | 'BZ'
+        | 'CF'
+        | 'CG'
+        | 'CI'
+        | 'CK'
+        | 'CM'
+        | 'CW'
+        | 'DM'
+        | 'ER'
+        | 'FJ'
+        | 'GA'
+        | 'GD'
+        | 'GM'
+        | 'GQ'
+        | 'HK'
+        | 'JM'
+        | 'KM'
+        | 'KP'
+        | 'LY'
+        | 'ML'
+        | 'MO'
+        | 'MR'
+        | 'QA'
+        | 'RW'
+        | 'SB'
+        | 'SC'
+        | 'SL'
+        | 'SO'
+        | 'SR'
+        | 'SS'
+        | 'ST'
+        | 'SX'
+        | 'SY'
+        | 'TD'
+        | 'TG'
+        | 'TK'
+        | 'TO'
+        | 'TV'
+        | 'UG'
+        | 'UM'
+        | 'VU'
+        | 'YE'
+        | 'ZW';
+
+      /**
+       * Primary street address.
+       */
+      line_1: string;
+
+      /**
+       * Secondary street address, or null if not recorded.
+       */
+      line_2?: string | null;
+
+      /**
+       * Postal code. May be omitted or null, because the country has no postal codes.
+       */
+      postal_code?: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -19424,86 +19768,60 @@ export namespace AccountHolderCreateParams {
         | 'DZ'
         | 'AS'
         | 'AD'
-        | 'AO'
         | 'AI'
-        | 'AQ'
-        | 'AG'
         | 'AR'
         | 'AM'
-        | 'AW'
         | 'AU'
         | 'AT'
         | 'AZ'
-        | 'BS'
         | 'BH'
         | 'BD'
         | 'BB'
         | 'BY'
         | 'BE'
-        | 'BZ'
-        | 'BJ'
         | 'BM'
         | 'BT'
-        | 'BO'
         | 'BA'
-        | 'BW'
-        | 'BV'
         | 'BR'
         | 'IO'
         | 'BN'
         | 'BG'
-        | 'BF'
-        | 'BI'
         | 'KH'
-        | 'CM'
         | 'CA'
         | 'CV'
         | 'KY'
-        | 'CF'
-        | 'TD'
         | 'CL'
         | 'CN'
         | 'CX'
         | 'CC'
         | 'CO'
-        | 'KM'
-        | 'CG'
         | 'CD'
-        | 'CK'
         | 'CR'
-        | 'CI'
         | 'HR'
         | 'CU'
         | 'CY'
         | 'CZ'
         | 'DK'
         | 'DJ'
-        | 'DM'
         | 'DO'
         | 'EC'
         | 'EG'
         | 'SV'
-        | 'GQ'
-        | 'ER'
         | 'EE'
         | 'ET'
         | 'FK'
         | 'FO'
-        | 'FJ'
         | 'FI'
         | 'FR'
         | 'GF'
         | 'PF'
         | 'TF'
-        | 'GA'
-        | 'GM'
         | 'GE'
         | 'DE'
         | 'GH'
         | 'GI'
         | 'GR'
         | 'GL'
-        | 'GD'
         | 'GP'
         | 'GU'
         | 'GT'
@@ -19514,7 +19832,6 @@ export namespace AccountHolderCreateParams {
         | 'HM'
         | 'VA'
         | 'HN'
-        | 'HK'
         | 'HU'
         | 'IS'
         | 'IN'
@@ -19524,13 +19841,11 @@ export namespace AccountHolderCreateParams {
         | 'IE'
         | 'IL'
         | 'IT'
-        | 'JM'
         | 'JP'
         | 'JO'
         | 'KZ'
         | 'KE'
         | 'KI'
-        | 'KP'
         | 'KR'
         | 'KW'
         | 'KG'
@@ -19539,20 +19854,16 @@ export namespace AccountHolderCreateParams {
         | 'LB'
         | 'LS'
         | 'LR'
-        | 'LY'
         | 'LI'
         | 'LT'
         | 'LU'
-        | 'MO'
         | 'MG'
         | 'MW'
         | 'MY'
         | 'MV'
-        | 'ML'
         | 'MT'
         | 'MH'
         | 'MQ'
-        | 'MR'
         | 'MU'
         | 'YT'
         | 'MX'
@@ -19591,11 +19902,9 @@ export namespace AccountHolderCreateParams {
         | 'PL'
         | 'PT'
         | 'PR'
-        | 'QA'
         | 'RE'
         | 'RO'
         | 'RU'
-        | 'RW'
         | 'SH'
         | 'KN'
         | 'LC'
@@ -19603,61 +19912,42 @@ export namespace AccountHolderCreateParams {
         | 'VC'
         | 'WS'
         | 'SM'
-        | 'ST'
         | 'SA'
         | 'SN'
-        | 'SC'
-        | 'SL'
         | 'SG'
         | 'SK'
         | 'SI'
-        | 'SB'
-        | 'SO'
         | 'ZA'
         | 'GS'
         | 'ES'
         | 'LK'
         | 'SD'
-        | 'SR'
         | 'SJ'
         | 'SZ'
         | 'SE'
         | 'CH'
-        | 'SY'
         | 'TW'
         | 'TJ'
         | 'TZ'
         | 'TH'
         | 'TL'
-        | 'TG'
-        | 'TK'
-        | 'TO'
         | 'TT'
         | 'TN'
         | 'TR'
         | 'TM'
         | 'TC'
-        | 'TV'
-        | 'UG'
         | 'UA'
-        | 'AE'
         | 'GB'
-        | 'UM'
         | 'UY'
         | 'UZ'
-        | 'VU'
         | 'VE'
         | 'VN'
         | 'VG'
         | 'VI'
         | 'WF'
         | 'EH'
-        | 'YE'
         | 'ZM'
-        | 'ZW'
         | 'AX'
-        | 'BQ'
-        | 'CW'
         | 'GG'
         | 'IM'
         | 'JE'
@@ -19665,8 +19955,6 @@ export namespace AccountHolderCreateParams {
         | 'BL'
         | 'MF'
         | 'RS'
-        | 'SX'
-        | 'SS'
         | 'XK';
 
       /**
@@ -19683,6 +19971,94 @@ export namespace AccountHolderCreateParams {
        * Secondary street address, or null if not recorded.
        */
       line_2?: string | null;
+
+      /**
+       * State, province, or region, or null if not recorded.
+       */
+      state?: string | null;
+    }
+
+    export interface V1NoPostalCodeResidentialAddressRequest {
+      /**
+       * City or locality.
+       */
+      city: string;
+
+      /**
+       * ISO 3166-1 alpha-2 code of a country without postal codes.
+       */
+      country_code:
+        | 'AE'
+        | 'AG'
+        | 'AO'
+        | 'AQ'
+        | 'AW'
+        | 'BF'
+        | 'BI'
+        | 'BJ'
+        | 'BO'
+        | 'BQ'
+        | 'BS'
+        | 'BV'
+        | 'BW'
+        | 'BZ'
+        | 'CF'
+        | 'CG'
+        | 'CI'
+        | 'CK'
+        | 'CM'
+        | 'CW'
+        | 'DM'
+        | 'ER'
+        | 'FJ'
+        | 'GA'
+        | 'GD'
+        | 'GM'
+        | 'GQ'
+        | 'HK'
+        | 'JM'
+        | 'KM'
+        | 'KP'
+        | 'LY'
+        | 'ML'
+        | 'MO'
+        | 'MR'
+        | 'QA'
+        | 'RW'
+        | 'SB'
+        | 'SC'
+        | 'SL'
+        | 'SO'
+        | 'SR'
+        | 'SS'
+        | 'ST'
+        | 'SX'
+        | 'SY'
+        | 'TD'
+        | 'TG'
+        | 'TK'
+        | 'TO'
+        | 'TV'
+        | 'UG'
+        | 'UM'
+        | 'VU'
+        | 'YE'
+        | 'ZW';
+
+      /**
+       * Primary street address.
+       */
+      line_1: string;
+
+      /**
+       * Secondary street address, or null if not recorded.
+       */
+      line_2?: string | null;
+
+      /**
+       * Postal code. May be omitted or null, because the country has no postal codes.
+       */
+      postal_code?: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -19758,11 +20134,14 @@ export namespace AccountHolderUpdateParams {
     /**
      * Residential address of the account holder. **US address** requires
      * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-     * other country and allows `state` to be null.
+     * other country with postal codes, requires `postal_code` and allows `state` to be
+     * null. **Address without postal code** accepts a country without postal codes and
+     * allows `postal_code` and `state` to be omitted or null.
      */
     residential_address:
       | V1UsBeneficiaryData.V1UsResidentialAddressRequest
-      | V1UsBeneficiaryData.V1NonUsResidentialAddressRequest;
+      | V1UsBeneficiaryData.V1NonUsResidentialAddressRequest
+      | V1UsBeneficiaryData.V1NoPostalCodeResidentialAddressRequest;
   }
 
   export namespace V1UsBeneficiaryData {
@@ -19825,86 +20204,60 @@ export namespace AccountHolderUpdateParams {
         | 'DZ'
         | 'AS'
         | 'AD'
-        | 'AO'
         | 'AI'
-        | 'AQ'
-        | 'AG'
         | 'AR'
         | 'AM'
-        | 'AW'
         | 'AU'
         | 'AT'
         | 'AZ'
-        | 'BS'
         | 'BH'
         | 'BD'
         | 'BB'
         | 'BY'
         | 'BE'
-        | 'BZ'
-        | 'BJ'
         | 'BM'
         | 'BT'
-        | 'BO'
         | 'BA'
-        | 'BW'
-        | 'BV'
         | 'BR'
         | 'IO'
         | 'BN'
         | 'BG'
-        | 'BF'
-        | 'BI'
         | 'KH'
-        | 'CM'
         | 'CA'
         | 'CV'
         | 'KY'
-        | 'CF'
-        | 'TD'
         | 'CL'
         | 'CN'
         | 'CX'
         | 'CC'
         | 'CO'
-        | 'KM'
-        | 'CG'
         | 'CD'
-        | 'CK'
         | 'CR'
-        | 'CI'
         | 'HR'
         | 'CU'
         | 'CY'
         | 'CZ'
         | 'DK'
         | 'DJ'
-        | 'DM'
         | 'DO'
         | 'EC'
         | 'EG'
         | 'SV'
-        | 'GQ'
-        | 'ER'
         | 'EE'
         | 'ET'
         | 'FK'
         | 'FO'
-        | 'FJ'
         | 'FI'
         | 'FR'
         | 'GF'
         | 'PF'
         | 'TF'
-        | 'GA'
-        | 'GM'
         | 'GE'
         | 'DE'
         | 'GH'
         | 'GI'
         | 'GR'
         | 'GL'
-        | 'GD'
         | 'GP'
         | 'GU'
         | 'GT'
@@ -19915,7 +20268,6 @@ export namespace AccountHolderUpdateParams {
         | 'HM'
         | 'VA'
         | 'HN'
-        | 'HK'
         | 'HU'
         | 'IS'
         | 'IN'
@@ -19925,13 +20277,11 @@ export namespace AccountHolderUpdateParams {
         | 'IE'
         | 'IL'
         | 'IT'
-        | 'JM'
         | 'JP'
         | 'JO'
         | 'KZ'
         | 'KE'
         | 'KI'
-        | 'KP'
         | 'KR'
         | 'KW'
         | 'KG'
@@ -19940,20 +20290,16 @@ export namespace AccountHolderUpdateParams {
         | 'LB'
         | 'LS'
         | 'LR'
-        | 'LY'
         | 'LI'
         | 'LT'
         | 'LU'
-        | 'MO'
         | 'MG'
         | 'MW'
         | 'MY'
         | 'MV'
-        | 'ML'
         | 'MT'
         | 'MH'
         | 'MQ'
-        | 'MR'
         | 'MU'
         | 'YT'
         | 'MX'
@@ -19992,11 +20338,9 @@ export namespace AccountHolderUpdateParams {
         | 'PL'
         | 'PT'
         | 'PR'
-        | 'QA'
         | 'RE'
         | 'RO'
         | 'RU'
-        | 'RW'
         | 'SH'
         | 'KN'
         | 'LC'
@@ -20004,61 +20348,42 @@ export namespace AccountHolderUpdateParams {
         | 'VC'
         | 'WS'
         | 'SM'
-        | 'ST'
         | 'SA'
         | 'SN'
-        | 'SC'
-        | 'SL'
         | 'SG'
         | 'SK'
         | 'SI'
-        | 'SB'
-        | 'SO'
         | 'ZA'
         | 'GS'
         | 'ES'
         | 'LK'
         | 'SD'
-        | 'SR'
         | 'SJ'
         | 'SZ'
         | 'SE'
         | 'CH'
-        | 'SY'
         | 'TW'
         | 'TJ'
         | 'TZ'
         | 'TH'
         | 'TL'
-        | 'TG'
-        | 'TK'
-        | 'TO'
         | 'TT'
         | 'TN'
         | 'TR'
         | 'TM'
         | 'TC'
-        | 'TV'
-        | 'UG'
         | 'UA'
-        | 'AE'
         | 'GB'
-        | 'UM'
         | 'UY'
         | 'UZ'
-        | 'VU'
         | 'VE'
         | 'VN'
         | 'VG'
         | 'VI'
         | 'WF'
         | 'EH'
-        | 'YE'
         | 'ZM'
-        | 'ZW'
         | 'AX'
-        | 'BQ'
-        | 'CW'
         | 'GG'
         | 'IM'
         | 'JE'
@@ -20066,8 +20391,6 @@ export namespace AccountHolderUpdateParams {
         | 'BL'
         | 'MF'
         | 'RS'
-        | 'SX'
-        | 'SS'
         | 'XK';
 
       /**
@@ -20084,6 +20407,94 @@ export namespace AccountHolderUpdateParams {
        * Secondary street address, or null if not recorded.
        */
       line_2?: string | null;
+
+      /**
+       * State, province, or region, or null if not recorded.
+       */
+      state?: string | null;
+    }
+
+    export interface V1NoPostalCodeResidentialAddressRequest {
+      /**
+       * City or locality.
+       */
+      city: string;
+
+      /**
+       * ISO 3166-1 alpha-2 code of a country without postal codes.
+       */
+      country_code:
+        | 'AE'
+        | 'AG'
+        | 'AO'
+        | 'AQ'
+        | 'AW'
+        | 'BF'
+        | 'BI'
+        | 'BJ'
+        | 'BO'
+        | 'BQ'
+        | 'BS'
+        | 'BV'
+        | 'BW'
+        | 'BZ'
+        | 'CF'
+        | 'CG'
+        | 'CI'
+        | 'CK'
+        | 'CM'
+        | 'CW'
+        | 'DM'
+        | 'ER'
+        | 'FJ'
+        | 'GA'
+        | 'GD'
+        | 'GM'
+        | 'GQ'
+        | 'HK'
+        | 'JM'
+        | 'KM'
+        | 'KP'
+        | 'LY'
+        | 'ML'
+        | 'MO'
+        | 'MR'
+        | 'QA'
+        | 'RW'
+        | 'SB'
+        | 'SC'
+        | 'SL'
+        | 'SO'
+        | 'SR'
+        | 'SS'
+        | 'ST'
+        | 'SX'
+        | 'SY'
+        | 'TD'
+        | 'TG'
+        | 'TK'
+        | 'TO'
+        | 'TV'
+        | 'UG'
+        | 'UM'
+        | 'VU'
+        | 'YE'
+        | 'ZW';
+
+      /**
+       * Primary street address.
+       */
+      line_1: string;
+
+      /**
+       * Secondary street address, or null if not recorded.
+       */
+      line_2?: string | null;
+
+      /**
+       * Postal code. May be omitted or null, because the country has no postal codes.
+       */
+      postal_code?: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -20365,11 +20776,14 @@ export namespace AccountHolderUpdateParams {
     /**
      * Residential address of the account holder. **US address** requires
      * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-     * other country and allows `state` to be null.
+     * other country with postal codes, requires `postal_code` and allows `state` to be
+     * null. **Address without postal code** accepts a country without postal codes and
+     * allows `postal_code` and `state` to be omitted or null.
      */
     residential_address:
       | V1NonUsBeneficiaryData.V1UsResidentialAddressRequest
-      | V1NonUsBeneficiaryData.V1NonUsResidentialAddressRequest;
+      | V1NonUsBeneficiaryData.V1NonUsResidentialAddressRequest
+      | V1NonUsBeneficiaryData.V1NoPostalCodeResidentialAddressRequest;
   }
 
   export namespace V1NonUsBeneficiaryData {
@@ -20429,86 +20843,60 @@ export namespace AccountHolderUpdateParams {
         | 'DZ'
         | 'AS'
         | 'AD'
-        | 'AO'
         | 'AI'
-        | 'AQ'
-        | 'AG'
         | 'AR'
         | 'AM'
-        | 'AW'
         | 'AU'
         | 'AT'
         | 'AZ'
-        | 'BS'
         | 'BH'
         | 'BD'
         | 'BB'
         | 'BY'
         | 'BE'
-        | 'BZ'
-        | 'BJ'
         | 'BM'
         | 'BT'
-        | 'BO'
         | 'BA'
-        | 'BW'
-        | 'BV'
         | 'BR'
         | 'IO'
         | 'BN'
         | 'BG'
-        | 'BF'
-        | 'BI'
         | 'KH'
-        | 'CM'
         | 'CA'
         | 'CV'
         | 'KY'
-        | 'CF'
-        | 'TD'
         | 'CL'
         | 'CN'
         | 'CX'
         | 'CC'
         | 'CO'
-        | 'KM'
-        | 'CG'
         | 'CD'
-        | 'CK'
         | 'CR'
-        | 'CI'
         | 'HR'
         | 'CU'
         | 'CY'
         | 'CZ'
         | 'DK'
         | 'DJ'
-        | 'DM'
         | 'DO'
         | 'EC'
         | 'EG'
         | 'SV'
-        | 'GQ'
-        | 'ER'
         | 'EE'
         | 'ET'
         | 'FK'
         | 'FO'
-        | 'FJ'
         | 'FI'
         | 'FR'
         | 'GF'
         | 'PF'
         | 'TF'
-        | 'GA'
-        | 'GM'
         | 'GE'
         | 'DE'
         | 'GH'
         | 'GI'
         | 'GR'
         | 'GL'
-        | 'GD'
         | 'GP'
         | 'GU'
         | 'GT'
@@ -20519,7 +20907,6 @@ export namespace AccountHolderUpdateParams {
         | 'HM'
         | 'VA'
         | 'HN'
-        | 'HK'
         | 'HU'
         | 'IS'
         | 'IN'
@@ -20529,13 +20916,11 @@ export namespace AccountHolderUpdateParams {
         | 'IE'
         | 'IL'
         | 'IT'
-        | 'JM'
         | 'JP'
         | 'JO'
         | 'KZ'
         | 'KE'
         | 'KI'
-        | 'KP'
         | 'KR'
         | 'KW'
         | 'KG'
@@ -20544,20 +20929,16 @@ export namespace AccountHolderUpdateParams {
         | 'LB'
         | 'LS'
         | 'LR'
-        | 'LY'
         | 'LI'
         | 'LT'
         | 'LU'
-        | 'MO'
         | 'MG'
         | 'MW'
         | 'MY'
         | 'MV'
-        | 'ML'
         | 'MT'
         | 'MH'
         | 'MQ'
-        | 'MR'
         | 'MU'
         | 'YT'
         | 'MX'
@@ -20596,11 +20977,9 @@ export namespace AccountHolderUpdateParams {
         | 'PL'
         | 'PT'
         | 'PR'
-        | 'QA'
         | 'RE'
         | 'RO'
         | 'RU'
-        | 'RW'
         | 'SH'
         | 'KN'
         | 'LC'
@@ -20608,61 +20987,42 @@ export namespace AccountHolderUpdateParams {
         | 'VC'
         | 'WS'
         | 'SM'
-        | 'ST'
         | 'SA'
         | 'SN'
-        | 'SC'
-        | 'SL'
         | 'SG'
         | 'SK'
         | 'SI'
-        | 'SB'
-        | 'SO'
         | 'ZA'
         | 'GS'
         | 'ES'
         | 'LK'
         | 'SD'
-        | 'SR'
         | 'SJ'
         | 'SZ'
         | 'SE'
         | 'CH'
-        | 'SY'
         | 'TW'
         | 'TJ'
         | 'TZ'
         | 'TH'
         | 'TL'
-        | 'TG'
-        | 'TK'
-        | 'TO'
         | 'TT'
         | 'TN'
         | 'TR'
         | 'TM'
         | 'TC'
-        | 'TV'
-        | 'UG'
         | 'UA'
-        | 'AE'
         | 'GB'
-        | 'UM'
         | 'UY'
         | 'UZ'
-        | 'VU'
         | 'VE'
         | 'VN'
         | 'VG'
         | 'VI'
         | 'WF'
         | 'EH'
-        | 'YE'
         | 'ZM'
-        | 'ZW'
         | 'AX'
-        | 'BQ'
-        | 'CW'
         | 'GG'
         | 'IM'
         | 'JE'
@@ -20670,8 +21030,6 @@ export namespace AccountHolderUpdateParams {
         | 'BL'
         | 'MF'
         | 'RS'
-        | 'SX'
-        | 'SS'
         | 'XK';
 
       /**
@@ -20688,6 +21046,94 @@ export namespace AccountHolderUpdateParams {
        * Secondary street address, or null if not recorded.
        */
       line_2?: string | null;
+
+      /**
+       * State, province, or region, or null if not recorded.
+       */
+      state?: string | null;
+    }
+
+    export interface V1NoPostalCodeResidentialAddressRequest {
+      /**
+       * City or locality.
+       */
+      city: string;
+
+      /**
+       * ISO 3166-1 alpha-2 code of a country without postal codes.
+       */
+      country_code:
+        | 'AE'
+        | 'AG'
+        | 'AO'
+        | 'AQ'
+        | 'AW'
+        | 'BF'
+        | 'BI'
+        | 'BJ'
+        | 'BO'
+        | 'BQ'
+        | 'BS'
+        | 'BV'
+        | 'BW'
+        | 'BZ'
+        | 'CF'
+        | 'CG'
+        | 'CI'
+        | 'CK'
+        | 'CM'
+        | 'CW'
+        | 'DM'
+        | 'ER'
+        | 'FJ'
+        | 'GA'
+        | 'GD'
+        | 'GM'
+        | 'GQ'
+        | 'HK'
+        | 'JM'
+        | 'KM'
+        | 'KP'
+        | 'LY'
+        | 'ML'
+        | 'MO'
+        | 'MR'
+        | 'QA'
+        | 'RW'
+        | 'SB'
+        | 'SC'
+        | 'SL'
+        | 'SO'
+        | 'SR'
+        | 'SS'
+        | 'ST'
+        | 'SX'
+        | 'SY'
+        | 'TD'
+        | 'TG'
+        | 'TK'
+        | 'TO'
+        | 'TV'
+        | 'UG'
+        | 'UM'
+        | 'VU'
+        | 'YE'
+        | 'ZW';
+
+      /**
+       * Primary street address.
+       */
+      line_1: string;
+
+      /**
+       * Secondary street address, or null if not recorded.
+       */
+      line_2?: string | null;
+
+      /**
+       * Postal code. May be omitted or null, because the country has no postal codes.
+       */
+      postal_code?: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -20974,20 +21420,26 @@ export namespace AccountHolderUpdateParams {
     /**
      * Physical operating address of the business. **US address** requires
      * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-     * other country and allows `state` to be null.
+     * other country with postal codes, requires `postal_code` and allows `state` to be
+     * null. **Address without postal code** accepts a country without postal codes and
+     * allows `postal_code` and `state` to be omitted or null.
      */
     physical_address:
       | V1BusinessBeneficiaryData.V1UsResidentialAddressRequest
-      | V1BusinessBeneficiaryData.V1NonUsResidentialAddressRequest;
+      | V1BusinessBeneficiaryData.V1NonUsResidentialAddressRequest
+      | V1BusinessBeneficiaryData.V1NoPostalCodeResidentialAddressRequest;
 
     /**
      * Registered legal address of the business. **US address** requires
      * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-     * other country and allows `state` to be null.
+     * other country with postal codes, requires `postal_code` and allows `state` to be
+     * null. **Address without postal code** accepts a country without postal codes and
+     * allows `postal_code` and `state` to be omitted or null.
      */
     registered_address:
       | V1BusinessBeneficiaryData.V1UsResidentialAddressRequest
-      | V1BusinessBeneficiaryData.V1NonUsResidentialAddressRequest;
+      | V1BusinessBeneficiaryData.V1NonUsResidentialAddressRequest
+      | V1BusinessBeneficiaryData.V1NoPostalCodeResidentialAddressRequest;
 
     /**
      * Business registration number: type "ein" (Employer Identification Number, format
@@ -21042,11 +21494,14 @@ export namespace AccountHolderUpdateParams {
       /**
        * Residential address of the account holder. **US address** requires
        * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-       * other country and allows `state` to be null.
+       * other country with postal codes, requires `postal_code` and allows `state` to be
+       * null. **Address without postal code** accepts a country without postal codes and
+       * allows `postal_code` and `state` to be omitted or null.
        */
       residential_address:
         | V1UsBeneficiaryData.V1UsResidentialAddressRequest
-        | V1UsBeneficiaryData.V1NonUsResidentialAddressRequest;
+        | V1UsBeneficiaryData.V1NonUsResidentialAddressRequest
+        | V1UsBeneficiaryData.V1NoPostalCodeResidentialAddressRequest;
     }
 
     export namespace V1UsBeneficiaryData {
@@ -21109,86 +21564,60 @@ export namespace AccountHolderUpdateParams {
           | 'DZ'
           | 'AS'
           | 'AD'
-          | 'AO'
           | 'AI'
-          | 'AQ'
-          | 'AG'
           | 'AR'
           | 'AM'
-          | 'AW'
           | 'AU'
           | 'AT'
           | 'AZ'
-          | 'BS'
           | 'BH'
           | 'BD'
           | 'BB'
           | 'BY'
           | 'BE'
-          | 'BZ'
-          | 'BJ'
           | 'BM'
           | 'BT'
-          | 'BO'
           | 'BA'
-          | 'BW'
-          | 'BV'
           | 'BR'
           | 'IO'
           | 'BN'
           | 'BG'
-          | 'BF'
-          | 'BI'
           | 'KH'
-          | 'CM'
           | 'CA'
           | 'CV'
           | 'KY'
-          | 'CF'
-          | 'TD'
           | 'CL'
           | 'CN'
           | 'CX'
           | 'CC'
           | 'CO'
-          | 'KM'
-          | 'CG'
           | 'CD'
-          | 'CK'
           | 'CR'
-          | 'CI'
           | 'HR'
           | 'CU'
           | 'CY'
           | 'CZ'
           | 'DK'
           | 'DJ'
-          | 'DM'
           | 'DO'
           | 'EC'
           | 'EG'
           | 'SV'
-          | 'GQ'
-          | 'ER'
           | 'EE'
           | 'ET'
           | 'FK'
           | 'FO'
-          | 'FJ'
           | 'FI'
           | 'FR'
           | 'GF'
           | 'PF'
           | 'TF'
-          | 'GA'
-          | 'GM'
           | 'GE'
           | 'DE'
           | 'GH'
           | 'GI'
           | 'GR'
           | 'GL'
-          | 'GD'
           | 'GP'
           | 'GU'
           | 'GT'
@@ -21199,7 +21628,6 @@ export namespace AccountHolderUpdateParams {
           | 'HM'
           | 'VA'
           | 'HN'
-          | 'HK'
           | 'HU'
           | 'IS'
           | 'IN'
@@ -21209,13 +21637,11 @@ export namespace AccountHolderUpdateParams {
           | 'IE'
           | 'IL'
           | 'IT'
-          | 'JM'
           | 'JP'
           | 'JO'
           | 'KZ'
           | 'KE'
           | 'KI'
-          | 'KP'
           | 'KR'
           | 'KW'
           | 'KG'
@@ -21224,20 +21650,16 @@ export namespace AccountHolderUpdateParams {
           | 'LB'
           | 'LS'
           | 'LR'
-          | 'LY'
           | 'LI'
           | 'LT'
           | 'LU'
-          | 'MO'
           | 'MG'
           | 'MW'
           | 'MY'
           | 'MV'
-          | 'ML'
           | 'MT'
           | 'MH'
           | 'MQ'
-          | 'MR'
           | 'MU'
           | 'YT'
           | 'MX'
@@ -21276,11 +21698,9 @@ export namespace AccountHolderUpdateParams {
           | 'PL'
           | 'PT'
           | 'PR'
-          | 'QA'
           | 'RE'
           | 'RO'
           | 'RU'
-          | 'RW'
           | 'SH'
           | 'KN'
           | 'LC'
@@ -21288,61 +21708,42 @@ export namespace AccountHolderUpdateParams {
           | 'VC'
           | 'WS'
           | 'SM'
-          | 'ST'
           | 'SA'
           | 'SN'
-          | 'SC'
-          | 'SL'
           | 'SG'
           | 'SK'
           | 'SI'
-          | 'SB'
-          | 'SO'
           | 'ZA'
           | 'GS'
           | 'ES'
           | 'LK'
           | 'SD'
-          | 'SR'
           | 'SJ'
           | 'SZ'
           | 'SE'
           | 'CH'
-          | 'SY'
           | 'TW'
           | 'TJ'
           | 'TZ'
           | 'TH'
           | 'TL'
-          | 'TG'
-          | 'TK'
-          | 'TO'
           | 'TT'
           | 'TN'
           | 'TR'
           | 'TM'
           | 'TC'
-          | 'TV'
-          | 'UG'
           | 'UA'
-          | 'AE'
           | 'GB'
-          | 'UM'
           | 'UY'
           | 'UZ'
-          | 'VU'
           | 'VE'
           | 'VN'
           | 'VG'
           | 'VI'
           | 'WF'
           | 'EH'
-          | 'YE'
           | 'ZM'
-          | 'ZW'
           | 'AX'
-          | 'BQ'
-          | 'CW'
           | 'GG'
           | 'IM'
           | 'JE'
@@ -21350,8 +21751,6 @@ export namespace AccountHolderUpdateParams {
           | 'BL'
           | 'MF'
           | 'RS'
-          | 'SX'
-          | 'SS'
           | 'XK';
 
         /**
@@ -21368,6 +21767,94 @@ export namespace AccountHolderUpdateParams {
          * Secondary street address, or null if not recorded.
          */
         line_2?: string | null;
+
+        /**
+         * State, province, or region, or null if not recorded.
+         */
+        state?: string | null;
+      }
+
+      export interface V1NoPostalCodeResidentialAddressRequest {
+        /**
+         * City or locality.
+         */
+        city: string;
+
+        /**
+         * ISO 3166-1 alpha-2 code of a country without postal codes.
+         */
+        country_code:
+          | 'AE'
+          | 'AG'
+          | 'AO'
+          | 'AQ'
+          | 'AW'
+          | 'BF'
+          | 'BI'
+          | 'BJ'
+          | 'BO'
+          | 'BQ'
+          | 'BS'
+          | 'BV'
+          | 'BW'
+          | 'BZ'
+          | 'CF'
+          | 'CG'
+          | 'CI'
+          | 'CK'
+          | 'CM'
+          | 'CW'
+          | 'DM'
+          | 'ER'
+          | 'FJ'
+          | 'GA'
+          | 'GD'
+          | 'GM'
+          | 'GQ'
+          | 'HK'
+          | 'JM'
+          | 'KM'
+          | 'KP'
+          | 'LY'
+          | 'ML'
+          | 'MO'
+          | 'MR'
+          | 'QA'
+          | 'RW'
+          | 'SB'
+          | 'SC'
+          | 'SL'
+          | 'SO'
+          | 'SR'
+          | 'SS'
+          | 'ST'
+          | 'SX'
+          | 'SY'
+          | 'TD'
+          | 'TG'
+          | 'TK'
+          | 'TO'
+          | 'TV'
+          | 'UG'
+          | 'UM'
+          | 'VU'
+          | 'YE'
+          | 'ZW';
+
+        /**
+         * Primary street address.
+         */
+        line_1: string;
+
+        /**
+         * Secondary street address, or null if not recorded.
+         */
+        line_2?: string | null;
+
+        /**
+         * Postal code. May be omitted or null, because the country has no postal codes.
+         */
+        postal_code?: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -21649,11 +22136,14 @@ export namespace AccountHolderUpdateParams {
       /**
        * Residential address of the account holder. **US address** requires
        * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-       * other country and allows `state` to be null.
+       * other country with postal codes, requires `postal_code` and allows `state` to be
+       * null. **Address without postal code** accepts a country without postal codes and
+       * allows `postal_code` and `state` to be omitted or null.
        */
       residential_address:
         | V1NonUsBeneficiaryData.V1UsResidentialAddressRequest
-        | V1NonUsBeneficiaryData.V1NonUsResidentialAddressRequest;
+        | V1NonUsBeneficiaryData.V1NonUsResidentialAddressRequest
+        | V1NonUsBeneficiaryData.V1NoPostalCodeResidentialAddressRequest;
     }
 
     export namespace V1NonUsBeneficiaryData {
@@ -21713,86 +22203,60 @@ export namespace AccountHolderUpdateParams {
           | 'DZ'
           | 'AS'
           | 'AD'
-          | 'AO'
           | 'AI'
-          | 'AQ'
-          | 'AG'
           | 'AR'
           | 'AM'
-          | 'AW'
           | 'AU'
           | 'AT'
           | 'AZ'
-          | 'BS'
           | 'BH'
           | 'BD'
           | 'BB'
           | 'BY'
           | 'BE'
-          | 'BZ'
-          | 'BJ'
           | 'BM'
           | 'BT'
-          | 'BO'
           | 'BA'
-          | 'BW'
-          | 'BV'
           | 'BR'
           | 'IO'
           | 'BN'
           | 'BG'
-          | 'BF'
-          | 'BI'
           | 'KH'
-          | 'CM'
           | 'CA'
           | 'CV'
           | 'KY'
-          | 'CF'
-          | 'TD'
           | 'CL'
           | 'CN'
           | 'CX'
           | 'CC'
           | 'CO'
-          | 'KM'
-          | 'CG'
           | 'CD'
-          | 'CK'
           | 'CR'
-          | 'CI'
           | 'HR'
           | 'CU'
           | 'CY'
           | 'CZ'
           | 'DK'
           | 'DJ'
-          | 'DM'
           | 'DO'
           | 'EC'
           | 'EG'
           | 'SV'
-          | 'GQ'
-          | 'ER'
           | 'EE'
           | 'ET'
           | 'FK'
           | 'FO'
-          | 'FJ'
           | 'FI'
           | 'FR'
           | 'GF'
           | 'PF'
           | 'TF'
-          | 'GA'
-          | 'GM'
           | 'GE'
           | 'DE'
           | 'GH'
           | 'GI'
           | 'GR'
           | 'GL'
-          | 'GD'
           | 'GP'
           | 'GU'
           | 'GT'
@@ -21803,7 +22267,6 @@ export namespace AccountHolderUpdateParams {
           | 'HM'
           | 'VA'
           | 'HN'
-          | 'HK'
           | 'HU'
           | 'IS'
           | 'IN'
@@ -21813,13 +22276,11 @@ export namespace AccountHolderUpdateParams {
           | 'IE'
           | 'IL'
           | 'IT'
-          | 'JM'
           | 'JP'
           | 'JO'
           | 'KZ'
           | 'KE'
           | 'KI'
-          | 'KP'
           | 'KR'
           | 'KW'
           | 'KG'
@@ -21828,20 +22289,16 @@ export namespace AccountHolderUpdateParams {
           | 'LB'
           | 'LS'
           | 'LR'
-          | 'LY'
           | 'LI'
           | 'LT'
           | 'LU'
-          | 'MO'
           | 'MG'
           | 'MW'
           | 'MY'
           | 'MV'
-          | 'ML'
           | 'MT'
           | 'MH'
           | 'MQ'
-          | 'MR'
           | 'MU'
           | 'YT'
           | 'MX'
@@ -21880,11 +22337,9 @@ export namespace AccountHolderUpdateParams {
           | 'PL'
           | 'PT'
           | 'PR'
-          | 'QA'
           | 'RE'
           | 'RO'
           | 'RU'
-          | 'RW'
           | 'SH'
           | 'KN'
           | 'LC'
@@ -21892,61 +22347,42 @@ export namespace AccountHolderUpdateParams {
           | 'VC'
           | 'WS'
           | 'SM'
-          | 'ST'
           | 'SA'
           | 'SN'
-          | 'SC'
-          | 'SL'
           | 'SG'
           | 'SK'
           | 'SI'
-          | 'SB'
-          | 'SO'
           | 'ZA'
           | 'GS'
           | 'ES'
           | 'LK'
           | 'SD'
-          | 'SR'
           | 'SJ'
           | 'SZ'
           | 'SE'
           | 'CH'
-          | 'SY'
           | 'TW'
           | 'TJ'
           | 'TZ'
           | 'TH'
           | 'TL'
-          | 'TG'
-          | 'TK'
-          | 'TO'
           | 'TT'
           | 'TN'
           | 'TR'
           | 'TM'
           | 'TC'
-          | 'TV'
-          | 'UG'
           | 'UA'
-          | 'AE'
           | 'GB'
-          | 'UM'
           | 'UY'
           | 'UZ'
-          | 'VU'
           | 'VE'
           | 'VN'
           | 'VG'
           | 'VI'
           | 'WF'
           | 'EH'
-          | 'YE'
           | 'ZM'
-          | 'ZW'
           | 'AX'
-          | 'BQ'
-          | 'CW'
           | 'GG'
           | 'IM'
           | 'JE'
@@ -21954,8 +22390,6 @@ export namespace AccountHolderUpdateParams {
           | 'BL'
           | 'MF'
           | 'RS'
-          | 'SX'
-          | 'SS'
           | 'XK';
 
         /**
@@ -21972,6 +22406,94 @@ export namespace AccountHolderUpdateParams {
          * Secondary street address, or null if not recorded.
          */
         line_2?: string | null;
+
+        /**
+         * State, province, or region, or null if not recorded.
+         */
+        state?: string | null;
+      }
+
+      export interface V1NoPostalCodeResidentialAddressRequest {
+        /**
+         * City or locality.
+         */
+        city: string;
+
+        /**
+         * ISO 3166-1 alpha-2 code of a country without postal codes.
+         */
+        country_code:
+          | 'AE'
+          | 'AG'
+          | 'AO'
+          | 'AQ'
+          | 'AW'
+          | 'BF'
+          | 'BI'
+          | 'BJ'
+          | 'BO'
+          | 'BQ'
+          | 'BS'
+          | 'BV'
+          | 'BW'
+          | 'BZ'
+          | 'CF'
+          | 'CG'
+          | 'CI'
+          | 'CK'
+          | 'CM'
+          | 'CW'
+          | 'DM'
+          | 'ER'
+          | 'FJ'
+          | 'GA'
+          | 'GD'
+          | 'GM'
+          | 'GQ'
+          | 'HK'
+          | 'JM'
+          | 'KM'
+          | 'KP'
+          | 'LY'
+          | 'ML'
+          | 'MO'
+          | 'MR'
+          | 'QA'
+          | 'RW'
+          | 'SB'
+          | 'SC'
+          | 'SL'
+          | 'SO'
+          | 'SR'
+          | 'SS'
+          | 'ST'
+          | 'SX'
+          | 'SY'
+          | 'TD'
+          | 'TG'
+          | 'TK'
+          | 'TO'
+          | 'TV'
+          | 'UG'
+          | 'UM'
+          | 'VU'
+          | 'YE'
+          | 'ZW';
+
+        /**
+         * Primary street address.
+         */
+        line_1: string;
+
+        /**
+         * Secondary street address, or null if not recorded.
+         */
+        line_2?: string | null;
+
+        /**
+         * Postal code. May be omitted or null, because the country has no postal codes.
+         */
+        postal_code?: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -22005,11 +22527,14 @@ export namespace AccountHolderUpdateParams {
       /**
        * Residential address of the account holder. **US address** requires
        * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-       * other country and allows `state` to be null.
+       * other country with postal codes, requires `postal_code` and allows `state` to be
+       * null. **Address without postal code** accepts a country without postal codes and
+       * allows `postal_code` and `state` to be omitted or null.
        */
       residential_address:
         | UnionMember0.V1UsResidentialAddressRequest
-        | UnionMember0.V1NonUsResidentialAddressRequest;
+        | UnionMember0.V1NonUsResidentialAddressRequest
+        | UnionMember0.V1NoPostalCodeResidentialAddressRequest;
 
       /**
        * Role of the control person at the business (e.g., "CEO", "President", "Managing
@@ -22078,86 +22603,60 @@ export namespace AccountHolderUpdateParams {
           | 'DZ'
           | 'AS'
           | 'AD'
-          | 'AO'
           | 'AI'
-          | 'AQ'
-          | 'AG'
           | 'AR'
           | 'AM'
-          | 'AW'
           | 'AU'
           | 'AT'
           | 'AZ'
-          | 'BS'
           | 'BH'
           | 'BD'
           | 'BB'
           | 'BY'
           | 'BE'
-          | 'BZ'
-          | 'BJ'
           | 'BM'
           | 'BT'
-          | 'BO'
           | 'BA'
-          | 'BW'
-          | 'BV'
           | 'BR'
           | 'IO'
           | 'BN'
           | 'BG'
-          | 'BF'
-          | 'BI'
           | 'KH'
-          | 'CM'
           | 'CA'
           | 'CV'
           | 'KY'
-          | 'CF'
-          | 'TD'
           | 'CL'
           | 'CN'
           | 'CX'
           | 'CC'
           | 'CO'
-          | 'KM'
-          | 'CG'
           | 'CD'
-          | 'CK'
           | 'CR'
-          | 'CI'
           | 'HR'
           | 'CU'
           | 'CY'
           | 'CZ'
           | 'DK'
           | 'DJ'
-          | 'DM'
           | 'DO'
           | 'EC'
           | 'EG'
           | 'SV'
-          | 'GQ'
-          | 'ER'
           | 'EE'
           | 'ET'
           | 'FK'
           | 'FO'
-          | 'FJ'
           | 'FI'
           | 'FR'
           | 'GF'
           | 'PF'
           | 'TF'
-          | 'GA'
-          | 'GM'
           | 'GE'
           | 'DE'
           | 'GH'
           | 'GI'
           | 'GR'
           | 'GL'
-          | 'GD'
           | 'GP'
           | 'GU'
           | 'GT'
@@ -22168,7 +22667,6 @@ export namespace AccountHolderUpdateParams {
           | 'HM'
           | 'VA'
           | 'HN'
-          | 'HK'
           | 'HU'
           | 'IS'
           | 'IN'
@@ -22178,13 +22676,11 @@ export namespace AccountHolderUpdateParams {
           | 'IE'
           | 'IL'
           | 'IT'
-          | 'JM'
           | 'JP'
           | 'JO'
           | 'KZ'
           | 'KE'
           | 'KI'
-          | 'KP'
           | 'KR'
           | 'KW'
           | 'KG'
@@ -22193,20 +22689,16 @@ export namespace AccountHolderUpdateParams {
           | 'LB'
           | 'LS'
           | 'LR'
-          | 'LY'
           | 'LI'
           | 'LT'
           | 'LU'
-          | 'MO'
           | 'MG'
           | 'MW'
           | 'MY'
           | 'MV'
-          | 'ML'
           | 'MT'
           | 'MH'
           | 'MQ'
-          | 'MR'
           | 'MU'
           | 'YT'
           | 'MX'
@@ -22245,11 +22737,9 @@ export namespace AccountHolderUpdateParams {
           | 'PL'
           | 'PT'
           | 'PR'
-          | 'QA'
           | 'RE'
           | 'RO'
           | 'RU'
-          | 'RW'
           | 'SH'
           | 'KN'
           | 'LC'
@@ -22257,61 +22747,42 @@ export namespace AccountHolderUpdateParams {
           | 'VC'
           | 'WS'
           | 'SM'
-          | 'ST'
           | 'SA'
           | 'SN'
-          | 'SC'
-          | 'SL'
           | 'SG'
           | 'SK'
           | 'SI'
-          | 'SB'
-          | 'SO'
           | 'ZA'
           | 'GS'
           | 'ES'
           | 'LK'
           | 'SD'
-          | 'SR'
           | 'SJ'
           | 'SZ'
           | 'SE'
           | 'CH'
-          | 'SY'
           | 'TW'
           | 'TJ'
           | 'TZ'
           | 'TH'
           | 'TL'
-          | 'TG'
-          | 'TK'
-          | 'TO'
           | 'TT'
           | 'TN'
           | 'TR'
           | 'TM'
           | 'TC'
-          | 'TV'
-          | 'UG'
           | 'UA'
-          | 'AE'
           | 'GB'
-          | 'UM'
           | 'UY'
           | 'UZ'
-          | 'VU'
           | 'VE'
           | 'VN'
           | 'VG'
           | 'VI'
           | 'WF'
           | 'EH'
-          | 'YE'
           | 'ZM'
-          | 'ZW'
           | 'AX'
-          | 'BQ'
-          | 'CW'
           | 'GG'
           | 'IM'
           | 'JE'
@@ -22319,8 +22790,6 @@ export namespace AccountHolderUpdateParams {
           | 'BL'
           | 'MF'
           | 'RS'
-          | 'SX'
-          | 'SS'
           | 'XK';
 
         /**
@@ -22337,6 +22806,94 @@ export namespace AccountHolderUpdateParams {
          * Secondary street address, or null if not recorded.
          */
         line_2?: string | null;
+
+        /**
+         * State, province, or region, or null if not recorded.
+         */
+        state?: string | null;
+      }
+
+      export interface V1NoPostalCodeResidentialAddressRequest {
+        /**
+         * City or locality.
+         */
+        city: string;
+
+        /**
+         * ISO 3166-1 alpha-2 code of a country without postal codes.
+         */
+        country_code:
+          | 'AE'
+          | 'AG'
+          | 'AO'
+          | 'AQ'
+          | 'AW'
+          | 'BF'
+          | 'BI'
+          | 'BJ'
+          | 'BO'
+          | 'BQ'
+          | 'BS'
+          | 'BV'
+          | 'BW'
+          | 'BZ'
+          | 'CF'
+          | 'CG'
+          | 'CI'
+          | 'CK'
+          | 'CM'
+          | 'CW'
+          | 'DM'
+          | 'ER'
+          | 'FJ'
+          | 'GA'
+          | 'GD'
+          | 'GM'
+          | 'GQ'
+          | 'HK'
+          | 'JM'
+          | 'KM'
+          | 'KP'
+          | 'LY'
+          | 'ML'
+          | 'MO'
+          | 'MR'
+          | 'QA'
+          | 'RW'
+          | 'SB'
+          | 'SC'
+          | 'SL'
+          | 'SO'
+          | 'SR'
+          | 'SS'
+          | 'ST'
+          | 'SX'
+          | 'SY'
+          | 'TD'
+          | 'TG'
+          | 'TK'
+          | 'TO'
+          | 'TV'
+          | 'UG'
+          | 'UM'
+          | 'VU'
+          | 'YE'
+          | 'ZW';
+
+        /**
+         * Primary street address.
+         */
+        line_1: string;
+
+        /**
+         * Secondary street address, or null if not recorded.
+         */
+        line_2?: string | null;
+
+        /**
+         * Postal code. May be omitted or null, because the country has no postal codes.
+         */
+        postal_code?: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -22618,11 +23175,14 @@ export namespace AccountHolderUpdateParams {
       /**
        * Residential address of the account holder. **US address** requires
        * `country_code: US` and a two-letter `state`. **Non-US address** accepts any
-       * other country and allows `state` to be null.
+       * other country with postal codes, requires `postal_code` and allows `state` to be
+       * null. **Address without postal code** accepts a country without postal codes and
+       * allows `postal_code` and `state` to be omitted or null.
        */
       residential_address:
         | UnionMember1.V1UsResidentialAddressRequest
-        | UnionMember1.V1NonUsResidentialAddressRequest;
+        | UnionMember1.V1NonUsResidentialAddressRequest
+        | UnionMember1.V1NoPostalCodeResidentialAddressRequest;
 
       /**
        * Role of the control person at the business (e.g., "CEO", "President", "Managing
@@ -22688,86 +23248,60 @@ export namespace AccountHolderUpdateParams {
           | 'DZ'
           | 'AS'
           | 'AD'
-          | 'AO'
           | 'AI'
-          | 'AQ'
-          | 'AG'
           | 'AR'
           | 'AM'
-          | 'AW'
           | 'AU'
           | 'AT'
           | 'AZ'
-          | 'BS'
           | 'BH'
           | 'BD'
           | 'BB'
           | 'BY'
           | 'BE'
-          | 'BZ'
-          | 'BJ'
           | 'BM'
           | 'BT'
-          | 'BO'
           | 'BA'
-          | 'BW'
-          | 'BV'
           | 'BR'
           | 'IO'
           | 'BN'
           | 'BG'
-          | 'BF'
-          | 'BI'
           | 'KH'
-          | 'CM'
           | 'CA'
           | 'CV'
           | 'KY'
-          | 'CF'
-          | 'TD'
           | 'CL'
           | 'CN'
           | 'CX'
           | 'CC'
           | 'CO'
-          | 'KM'
-          | 'CG'
           | 'CD'
-          | 'CK'
           | 'CR'
-          | 'CI'
           | 'HR'
           | 'CU'
           | 'CY'
           | 'CZ'
           | 'DK'
           | 'DJ'
-          | 'DM'
           | 'DO'
           | 'EC'
           | 'EG'
           | 'SV'
-          | 'GQ'
-          | 'ER'
           | 'EE'
           | 'ET'
           | 'FK'
           | 'FO'
-          | 'FJ'
           | 'FI'
           | 'FR'
           | 'GF'
           | 'PF'
           | 'TF'
-          | 'GA'
-          | 'GM'
           | 'GE'
           | 'DE'
           | 'GH'
           | 'GI'
           | 'GR'
           | 'GL'
-          | 'GD'
           | 'GP'
           | 'GU'
           | 'GT'
@@ -22778,7 +23312,6 @@ export namespace AccountHolderUpdateParams {
           | 'HM'
           | 'VA'
           | 'HN'
-          | 'HK'
           | 'HU'
           | 'IS'
           | 'IN'
@@ -22788,13 +23321,11 @@ export namespace AccountHolderUpdateParams {
           | 'IE'
           | 'IL'
           | 'IT'
-          | 'JM'
           | 'JP'
           | 'JO'
           | 'KZ'
           | 'KE'
           | 'KI'
-          | 'KP'
           | 'KR'
           | 'KW'
           | 'KG'
@@ -22803,20 +23334,16 @@ export namespace AccountHolderUpdateParams {
           | 'LB'
           | 'LS'
           | 'LR'
-          | 'LY'
           | 'LI'
           | 'LT'
           | 'LU'
-          | 'MO'
           | 'MG'
           | 'MW'
           | 'MY'
           | 'MV'
-          | 'ML'
           | 'MT'
           | 'MH'
           | 'MQ'
-          | 'MR'
           | 'MU'
           | 'YT'
           | 'MX'
@@ -22855,11 +23382,9 @@ export namespace AccountHolderUpdateParams {
           | 'PL'
           | 'PT'
           | 'PR'
-          | 'QA'
           | 'RE'
           | 'RO'
           | 'RU'
-          | 'RW'
           | 'SH'
           | 'KN'
           | 'LC'
@@ -22867,61 +23392,42 @@ export namespace AccountHolderUpdateParams {
           | 'VC'
           | 'WS'
           | 'SM'
-          | 'ST'
           | 'SA'
           | 'SN'
-          | 'SC'
-          | 'SL'
           | 'SG'
           | 'SK'
           | 'SI'
-          | 'SB'
-          | 'SO'
           | 'ZA'
           | 'GS'
           | 'ES'
           | 'LK'
           | 'SD'
-          | 'SR'
           | 'SJ'
           | 'SZ'
           | 'SE'
           | 'CH'
-          | 'SY'
           | 'TW'
           | 'TJ'
           | 'TZ'
           | 'TH'
           | 'TL'
-          | 'TG'
-          | 'TK'
-          | 'TO'
           | 'TT'
           | 'TN'
           | 'TR'
           | 'TM'
           | 'TC'
-          | 'TV'
-          | 'UG'
           | 'UA'
-          | 'AE'
           | 'GB'
-          | 'UM'
           | 'UY'
           | 'UZ'
-          | 'VU'
           | 'VE'
           | 'VN'
           | 'VG'
           | 'VI'
           | 'WF'
           | 'EH'
-          | 'YE'
           | 'ZM'
-          | 'ZW'
           | 'AX'
-          | 'BQ'
-          | 'CW'
           | 'GG'
           | 'IM'
           | 'JE'
@@ -22929,8 +23435,6 @@ export namespace AccountHolderUpdateParams {
           | 'BL'
           | 'MF'
           | 'RS'
-          | 'SX'
-          | 'SS'
           | 'XK';
 
         /**
@@ -22947,6 +23451,94 @@ export namespace AccountHolderUpdateParams {
          * Secondary street address, or null if not recorded.
          */
         line_2?: string | null;
+
+        /**
+         * State, province, or region, or null if not recorded.
+         */
+        state?: string | null;
+      }
+
+      export interface V1NoPostalCodeResidentialAddressRequest {
+        /**
+         * City or locality.
+         */
+        city: string;
+
+        /**
+         * ISO 3166-1 alpha-2 code of a country without postal codes.
+         */
+        country_code:
+          | 'AE'
+          | 'AG'
+          | 'AO'
+          | 'AQ'
+          | 'AW'
+          | 'BF'
+          | 'BI'
+          | 'BJ'
+          | 'BO'
+          | 'BQ'
+          | 'BS'
+          | 'BV'
+          | 'BW'
+          | 'BZ'
+          | 'CF'
+          | 'CG'
+          | 'CI'
+          | 'CK'
+          | 'CM'
+          | 'CW'
+          | 'DM'
+          | 'ER'
+          | 'FJ'
+          | 'GA'
+          | 'GD'
+          | 'GM'
+          | 'GQ'
+          | 'HK'
+          | 'JM'
+          | 'KM'
+          | 'KP'
+          | 'LY'
+          | 'ML'
+          | 'MO'
+          | 'MR'
+          | 'QA'
+          | 'RW'
+          | 'SB'
+          | 'SC'
+          | 'SL'
+          | 'SO'
+          | 'SR'
+          | 'SS'
+          | 'ST'
+          | 'SX'
+          | 'SY'
+          | 'TD'
+          | 'TG'
+          | 'TK'
+          | 'TO'
+          | 'TV'
+          | 'UG'
+          | 'UM'
+          | 'VU'
+          | 'YE'
+          | 'ZW';
+
+        /**
+         * Primary street address.
+         */
+        line_1: string;
+
+        /**
+         * Secondary street address, or null if not recorded.
+         */
+        line_2?: string | null;
+
+        /**
+         * Postal code. May be omitted or null, because the country has no postal codes.
+         */
+        postal_code?: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -23002,86 +23594,60 @@ export namespace AccountHolderUpdateParams {
         | 'DZ'
         | 'AS'
         | 'AD'
-        | 'AO'
         | 'AI'
-        | 'AQ'
-        | 'AG'
         | 'AR'
         | 'AM'
-        | 'AW'
         | 'AU'
         | 'AT'
         | 'AZ'
-        | 'BS'
         | 'BH'
         | 'BD'
         | 'BB'
         | 'BY'
         | 'BE'
-        | 'BZ'
-        | 'BJ'
         | 'BM'
         | 'BT'
-        | 'BO'
         | 'BA'
-        | 'BW'
-        | 'BV'
         | 'BR'
         | 'IO'
         | 'BN'
         | 'BG'
-        | 'BF'
-        | 'BI'
         | 'KH'
-        | 'CM'
         | 'CA'
         | 'CV'
         | 'KY'
-        | 'CF'
-        | 'TD'
         | 'CL'
         | 'CN'
         | 'CX'
         | 'CC'
         | 'CO'
-        | 'KM'
-        | 'CG'
         | 'CD'
-        | 'CK'
         | 'CR'
-        | 'CI'
         | 'HR'
         | 'CU'
         | 'CY'
         | 'CZ'
         | 'DK'
         | 'DJ'
-        | 'DM'
         | 'DO'
         | 'EC'
         | 'EG'
         | 'SV'
-        | 'GQ'
-        | 'ER'
         | 'EE'
         | 'ET'
         | 'FK'
         | 'FO'
-        | 'FJ'
         | 'FI'
         | 'FR'
         | 'GF'
         | 'PF'
         | 'TF'
-        | 'GA'
-        | 'GM'
         | 'GE'
         | 'DE'
         | 'GH'
         | 'GI'
         | 'GR'
         | 'GL'
-        | 'GD'
         | 'GP'
         | 'GU'
         | 'GT'
@@ -23092,7 +23658,6 @@ export namespace AccountHolderUpdateParams {
         | 'HM'
         | 'VA'
         | 'HN'
-        | 'HK'
         | 'HU'
         | 'IS'
         | 'IN'
@@ -23102,13 +23667,11 @@ export namespace AccountHolderUpdateParams {
         | 'IE'
         | 'IL'
         | 'IT'
-        | 'JM'
         | 'JP'
         | 'JO'
         | 'KZ'
         | 'KE'
         | 'KI'
-        | 'KP'
         | 'KR'
         | 'KW'
         | 'KG'
@@ -23117,20 +23680,16 @@ export namespace AccountHolderUpdateParams {
         | 'LB'
         | 'LS'
         | 'LR'
-        | 'LY'
         | 'LI'
         | 'LT'
         | 'LU'
-        | 'MO'
         | 'MG'
         | 'MW'
         | 'MY'
         | 'MV'
-        | 'ML'
         | 'MT'
         | 'MH'
         | 'MQ'
-        | 'MR'
         | 'MU'
         | 'YT'
         | 'MX'
@@ -23169,11 +23728,9 @@ export namespace AccountHolderUpdateParams {
         | 'PL'
         | 'PT'
         | 'PR'
-        | 'QA'
         | 'RE'
         | 'RO'
         | 'RU'
-        | 'RW'
         | 'SH'
         | 'KN'
         | 'LC'
@@ -23181,61 +23738,42 @@ export namespace AccountHolderUpdateParams {
         | 'VC'
         | 'WS'
         | 'SM'
-        | 'ST'
         | 'SA'
         | 'SN'
-        | 'SC'
-        | 'SL'
         | 'SG'
         | 'SK'
         | 'SI'
-        | 'SB'
-        | 'SO'
         | 'ZA'
         | 'GS'
         | 'ES'
         | 'LK'
         | 'SD'
-        | 'SR'
         | 'SJ'
         | 'SZ'
         | 'SE'
         | 'CH'
-        | 'SY'
         | 'TW'
         | 'TJ'
         | 'TZ'
         | 'TH'
         | 'TL'
-        | 'TG'
-        | 'TK'
-        | 'TO'
         | 'TT'
         | 'TN'
         | 'TR'
         | 'TM'
         | 'TC'
-        | 'TV'
-        | 'UG'
         | 'UA'
-        | 'AE'
         | 'GB'
-        | 'UM'
         | 'UY'
         | 'UZ'
-        | 'VU'
         | 'VE'
         | 'VN'
         | 'VG'
         | 'VI'
         | 'WF'
         | 'EH'
-        | 'YE'
         | 'ZM'
-        | 'ZW'
         | 'AX'
-        | 'BQ'
-        | 'CW'
         | 'GG'
         | 'IM'
         | 'JE'
@@ -23243,8 +23781,6 @@ export namespace AccountHolderUpdateParams {
         | 'BL'
         | 'MF'
         | 'RS'
-        | 'SX'
-        | 'SS'
         | 'XK';
 
       /**
@@ -23261,6 +23797,94 @@ export namespace AccountHolderUpdateParams {
        * Secondary street address, or null if not recorded.
        */
       line_2?: string | null;
+
+      /**
+       * State, province, or region, or null if not recorded.
+       */
+      state?: string | null;
+    }
+
+    export interface V1NoPostalCodeResidentialAddressRequest {
+      /**
+       * City or locality.
+       */
+      city: string;
+
+      /**
+       * ISO 3166-1 alpha-2 code of a country without postal codes.
+       */
+      country_code:
+        | 'AE'
+        | 'AG'
+        | 'AO'
+        | 'AQ'
+        | 'AW'
+        | 'BF'
+        | 'BI'
+        | 'BJ'
+        | 'BO'
+        | 'BQ'
+        | 'BS'
+        | 'BV'
+        | 'BW'
+        | 'BZ'
+        | 'CF'
+        | 'CG'
+        | 'CI'
+        | 'CK'
+        | 'CM'
+        | 'CW'
+        | 'DM'
+        | 'ER'
+        | 'FJ'
+        | 'GA'
+        | 'GD'
+        | 'GM'
+        | 'GQ'
+        | 'HK'
+        | 'JM'
+        | 'KM'
+        | 'KP'
+        | 'LY'
+        | 'ML'
+        | 'MO'
+        | 'MR'
+        | 'QA'
+        | 'RW'
+        | 'SB'
+        | 'SC'
+        | 'SL'
+        | 'SO'
+        | 'SR'
+        | 'SS'
+        | 'ST'
+        | 'SX'
+        | 'SY'
+        | 'TD'
+        | 'TG'
+        | 'TK'
+        | 'TO'
+        | 'TV'
+        | 'UG'
+        | 'UM'
+        | 'VU'
+        | 'YE'
+        | 'ZW';
+
+      /**
+       * Primary street address.
+       */
+      line_1: string;
+
+      /**
+       * Secondary street address, or null if not recorded.
+       */
+      line_2?: string | null;
+
+      /**
+       * Postal code. May be omitted or null, because the country has no postal codes.
+       */
+      postal_code?: string | null;
 
       /**
        * State, province, or region, or null if not recorded.
@@ -23315,86 +23939,60 @@ export namespace AccountHolderUpdateParams {
         | 'DZ'
         | 'AS'
         | 'AD'
-        | 'AO'
         | 'AI'
-        | 'AQ'
-        | 'AG'
         | 'AR'
         | 'AM'
-        | 'AW'
         | 'AU'
         | 'AT'
         | 'AZ'
-        | 'BS'
         | 'BH'
         | 'BD'
         | 'BB'
         | 'BY'
         | 'BE'
-        | 'BZ'
-        | 'BJ'
         | 'BM'
         | 'BT'
-        | 'BO'
         | 'BA'
-        | 'BW'
-        | 'BV'
         | 'BR'
         | 'IO'
         | 'BN'
         | 'BG'
-        | 'BF'
-        | 'BI'
         | 'KH'
-        | 'CM'
         | 'CA'
         | 'CV'
         | 'KY'
-        | 'CF'
-        | 'TD'
         | 'CL'
         | 'CN'
         | 'CX'
         | 'CC'
         | 'CO'
-        | 'KM'
-        | 'CG'
         | 'CD'
-        | 'CK'
         | 'CR'
-        | 'CI'
         | 'HR'
         | 'CU'
         | 'CY'
         | 'CZ'
         | 'DK'
         | 'DJ'
-        | 'DM'
         | 'DO'
         | 'EC'
         | 'EG'
         | 'SV'
-        | 'GQ'
-        | 'ER'
         | 'EE'
         | 'ET'
         | 'FK'
         | 'FO'
-        | 'FJ'
         | 'FI'
         | 'FR'
         | 'GF'
         | 'PF'
         | 'TF'
-        | 'GA'
-        | 'GM'
         | 'GE'
         | 'DE'
         | 'GH'
         | 'GI'
         | 'GR'
         | 'GL'
-        | 'GD'
         | 'GP'
         | 'GU'
         | 'GT'
@@ -23405,7 +24003,6 @@ export namespace AccountHolderUpdateParams {
         | 'HM'
         | 'VA'
         | 'HN'
-        | 'HK'
         | 'HU'
         | 'IS'
         | 'IN'
@@ -23415,13 +24012,11 @@ export namespace AccountHolderUpdateParams {
         | 'IE'
         | 'IL'
         | 'IT'
-        | 'JM'
         | 'JP'
         | 'JO'
         | 'KZ'
         | 'KE'
         | 'KI'
-        | 'KP'
         | 'KR'
         | 'KW'
         | 'KG'
@@ -23430,20 +24025,16 @@ export namespace AccountHolderUpdateParams {
         | 'LB'
         | 'LS'
         | 'LR'
-        | 'LY'
         | 'LI'
         | 'LT'
         | 'LU'
-        | 'MO'
         | 'MG'
         | 'MW'
         | 'MY'
         | 'MV'
-        | 'ML'
         | 'MT'
         | 'MH'
         | 'MQ'
-        | 'MR'
         | 'MU'
         | 'YT'
         | 'MX'
@@ -23482,11 +24073,9 @@ export namespace AccountHolderUpdateParams {
         | 'PL'
         | 'PT'
         | 'PR'
-        | 'QA'
         | 'RE'
         | 'RO'
         | 'RU'
-        | 'RW'
         | 'SH'
         | 'KN'
         | 'LC'
@@ -23494,61 +24083,42 @@ export namespace AccountHolderUpdateParams {
         | 'VC'
         | 'WS'
         | 'SM'
-        | 'ST'
         | 'SA'
         | 'SN'
-        | 'SC'
-        | 'SL'
         | 'SG'
         | 'SK'
         | 'SI'
-        | 'SB'
-        | 'SO'
         | 'ZA'
         | 'GS'
         | 'ES'
         | 'LK'
         | 'SD'
-        | 'SR'
         | 'SJ'
         | 'SZ'
         | 'SE'
         | 'CH'
-        | 'SY'
         | 'TW'
         | 'TJ'
         | 'TZ'
         | 'TH'
         | 'TL'
-        | 'TG'
-        | 'TK'
-        | 'TO'
         | 'TT'
         | 'TN'
         | 'TR'
         | 'TM'
         | 'TC'
-        | 'TV'
-        | 'UG'
         | 'UA'
-        | 'AE'
         | 'GB'
-        | 'UM'
         | 'UY'
         | 'UZ'
-        | 'VU'
         | 'VE'
         | 'VN'
         | 'VG'
         | 'VI'
         | 'WF'
         | 'EH'
-        | 'YE'
         | 'ZM'
-        | 'ZW'
         | 'AX'
-        | 'BQ'
-        | 'CW'
         | 'GG'
         | 'IM'
         | 'JE'
@@ -23556,8 +24126,6 @@ export namespace AccountHolderUpdateParams {
         | 'BL'
         | 'MF'
         | 'RS'
-        | 'SX'
-        | 'SS'
         | 'XK';
 
       /**
@@ -23574,6 +24142,94 @@ export namespace AccountHolderUpdateParams {
        * Secondary street address, or null if not recorded.
        */
       line_2?: string | null;
+
+      /**
+       * State, province, or region, or null if not recorded.
+       */
+      state?: string | null;
+    }
+
+    export interface V1NoPostalCodeResidentialAddressRequest {
+      /**
+       * City or locality.
+       */
+      city: string;
+
+      /**
+       * ISO 3166-1 alpha-2 code of a country without postal codes.
+       */
+      country_code:
+        | 'AE'
+        | 'AG'
+        | 'AO'
+        | 'AQ'
+        | 'AW'
+        | 'BF'
+        | 'BI'
+        | 'BJ'
+        | 'BO'
+        | 'BQ'
+        | 'BS'
+        | 'BV'
+        | 'BW'
+        | 'BZ'
+        | 'CF'
+        | 'CG'
+        | 'CI'
+        | 'CK'
+        | 'CM'
+        | 'CW'
+        | 'DM'
+        | 'ER'
+        | 'FJ'
+        | 'GA'
+        | 'GD'
+        | 'GM'
+        | 'GQ'
+        | 'HK'
+        | 'JM'
+        | 'KM'
+        | 'KP'
+        | 'LY'
+        | 'ML'
+        | 'MO'
+        | 'MR'
+        | 'QA'
+        | 'RW'
+        | 'SB'
+        | 'SC'
+        | 'SL'
+        | 'SO'
+        | 'SR'
+        | 'SS'
+        | 'ST'
+        | 'SX'
+        | 'SY'
+        | 'TD'
+        | 'TG'
+        | 'TK'
+        | 'TO'
+        | 'TV'
+        | 'UG'
+        | 'UM'
+        | 'VU'
+        | 'YE'
+        | 'ZW';
+
+      /**
+       * Primary street address.
+       */
+      line_1: string;
+
+      /**
+       * Secondary street address, or null if not recorded.
+       */
+      line_2?: string | null;
+
+      /**
+       * Postal code. May be omitted or null, because the country has no postal codes.
+       */
+      postal_code?: string | null;
 
       /**
        * State, province, or region, or null if not recorded.

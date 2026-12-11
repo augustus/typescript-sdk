@@ -3569,6 +3569,16 @@ export namespace ConversionCreatedWebhookEvent {
     created_at: string;
 
     /**
+     * Actual converted amounts, or null until the conversion fills.
+     */
+    filled: Payload.Filled | null;
+
+    /**
+     * Conversion requested amounts.
+     */
+    intent: Payload.Intent;
+
+    /**
      * Set of up to 50 key-value string pairs you can attach to store structured
      * information, such as correlating this resource with an object in your own
      * system. Keys may be up to 40 characters and values up to 500 characters.
@@ -3581,11 +3591,6 @@ export namespace ConversionCreatedWebhookEvent {
     source_account_id: string | null;
 
     /**
-     * Amount as a string decimal (e.g. "100.50").
-     */
-    source_amount: string;
-
-    /**
      * Current status of the conversion.
      */
     status: 'initiated' | 'pending' | 'completed' | 'failed';
@@ -3596,11 +3601,6 @@ export namespace ConversionCreatedWebhookEvent {
     target_account_id: string | null;
 
     /**
-     * Amount as a string decimal (e.g. "100.50").
-     */
-    target_amount: string;
-
-    /**
      * Resource type discriminator.
      */
     type: 'conversion';
@@ -3609,6 +3609,33 @@ export namespace ConversionCreatedWebhookEvent {
      * ISO 8601 UTC timestamp when the conversion was last updated.
      */
     updated_at: string;
+  }
+
+  export namespace Payload {
+    /**
+     * Actual converted amounts, or null until the conversion fills.
+     */
+    export interface Filled {
+      /**
+       * Source amount converted, as a string decimal (e.g. "100.50").
+       */
+      source_amount: string;
+
+      /**
+       * Target amount the conversion pays out, as a string decimal (e.g. "100.50").
+       */
+      target_amount: string;
+    }
+
+    /**
+     * Conversion requested amounts.
+     */
+    export interface Intent {
+      /**
+       * Source amount requested, as a string decimal (e.g. "100.50").
+       */
+      source_amount: string;
+    }
   }
 }
 
@@ -3660,6 +3687,16 @@ export namespace ConversionCompletedWebhookEvent {
     created_at: string;
 
     /**
+     * Actual converted amounts, or null until the conversion fills.
+     */
+    filled: Payload.Filled | null;
+
+    /**
+     * Conversion requested amounts.
+     */
+    intent: Payload.Intent;
+
+    /**
      * Set of up to 50 key-value string pairs you can attach to store structured
      * information, such as correlating this resource with an object in your own
      * system. Keys may be up to 40 characters and values up to 500 characters.
@@ -3672,11 +3709,6 @@ export namespace ConversionCompletedWebhookEvent {
     source_account_id: string | null;
 
     /**
-     * Amount as a string decimal (e.g. "100.50").
-     */
-    source_amount: string;
-
-    /**
      * Current status of the conversion.
      */
     status: 'initiated' | 'pending' | 'completed' | 'failed';
@@ -3687,11 +3719,6 @@ export namespace ConversionCompletedWebhookEvent {
     target_account_id: string | null;
 
     /**
-     * Amount as a string decimal (e.g. "100.50").
-     */
-    target_amount: string;
-
-    /**
      * Resource type discriminator.
      */
     type: 'conversion';
@@ -3700,6 +3727,33 @@ export namespace ConversionCompletedWebhookEvent {
      * ISO 8601 UTC timestamp when the conversion was last updated.
      */
     updated_at: string;
+  }
+
+  export namespace Payload {
+    /**
+     * Actual converted amounts, or null until the conversion fills.
+     */
+    export interface Filled {
+      /**
+       * Source amount converted, as a string decimal (e.g. "100.50").
+       */
+      source_amount: string;
+
+      /**
+       * Target amount the conversion pays out, as a string decimal (e.g. "100.50").
+       */
+      target_amount: string;
+    }
+
+    /**
+     * Conversion requested amounts.
+     */
+    export interface Intent {
+      /**
+       * Source amount requested, as a string decimal (e.g. "100.50").
+       */
+      source_amount: string;
+    }
   }
 }
 
@@ -3751,6 +3805,16 @@ export namespace ConversionFailedWebhookEvent {
     created_at: string;
 
     /**
+     * Actual converted amounts, or null until the conversion fills.
+     */
+    filled: Payload.Filled | null;
+
+    /**
+     * Conversion requested amounts.
+     */
+    intent: Payload.Intent;
+
+    /**
      * Set of up to 50 key-value string pairs you can attach to store structured
      * information, such as correlating this resource with an object in your own
      * system. Keys may be up to 40 characters and values up to 500 characters.
@@ -3763,11 +3827,6 @@ export namespace ConversionFailedWebhookEvent {
     source_account_id: string | null;
 
     /**
-     * Amount as a string decimal (e.g. "100.50").
-     */
-    source_amount: string;
-
-    /**
      * Current status of the conversion.
      */
     status: 'initiated' | 'pending' | 'completed' | 'failed';
@@ -3778,11 +3837,6 @@ export namespace ConversionFailedWebhookEvent {
     target_account_id: string | null;
 
     /**
-     * Amount as a string decimal (e.g. "100.50").
-     */
-    target_amount: string;
-
-    /**
      * Resource type discriminator.
      */
     type: 'conversion';
@@ -3791,6 +3845,33 @@ export namespace ConversionFailedWebhookEvent {
      * ISO 8601 UTC timestamp when the conversion was last updated.
      */
     updated_at: string;
+  }
+
+  export namespace Payload {
+    /**
+     * Actual converted amounts, or null until the conversion fills.
+     */
+    export interface Filled {
+      /**
+       * Source amount converted, as a string decimal (e.g. "100.50").
+       */
+      source_amount: string;
+
+      /**
+       * Target amount the conversion pays out, as a string decimal (e.g. "100.50").
+       */
+      target_amount: string;
+    }
+
+    /**
+     * Conversion requested amounts.
+     */
+    export interface Intent {
+      /**
+       * Source amount requested, as a string decimal (e.g. "100.50").
+       */
+      source_amount: string;
+    }
   }
 }
 
@@ -4221,9 +4302,12 @@ export namespace AccountHolderActiveWebhookEvent {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -4825,9 +4909,12 @@ export namespace AccountHolderActiveWebhookEvent {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -5510,9 +5597,12 @@ export namespace AccountHolderActiveWebhookEvent {
           line_2: string | null;
 
           /**
-           * Postal or ZIP code.
+           * Postal or ZIP code. Null when none was given for a country without postal codes:
+           * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+           * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+           * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
            */
-          postal_code: string;
+          postal_code: string | null;
 
           /**
            * State, province, or region, or null if not recorded.
@@ -6114,9 +6204,12 @@ export namespace AccountHolderActiveWebhookEvent {
           line_2: string | null;
 
           /**
-           * Postal or ZIP code.
+           * Postal or ZIP code. Null when none was given for a country without postal codes:
+           * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+           * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+           * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
            */
-          postal_code: string;
+          postal_code: string | null;
 
           /**
            * State, province, or region, or null if not recorded.
@@ -6477,9 +6570,12 @@ export namespace AccountHolderActiveWebhookEvent {
           line_2: string | null;
 
           /**
-           * Postal or ZIP code.
+           * Postal or ZIP code. Null when none was given for a country without postal codes:
+           * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+           * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+           * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
            */
-          postal_code: string;
+          postal_code: string | null;
 
           /**
            * State, province, or region, or null if not recorded.
@@ -7085,9 +7181,12 @@ export namespace AccountHolderActiveWebhookEvent {
           line_2: string | null;
 
           /**
-           * Postal or ZIP code.
+           * Postal or ZIP code. Null when none was given for a country without postal codes:
+           * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+           * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+           * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
            */
-          postal_code: string;
+          postal_code: string | null;
 
           /**
            * State, province, or region, or null if not recorded.
@@ -7399,9 +7498,12 @@ export namespace AccountHolderActiveWebhookEvent {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -7712,9 +7814,12 @@ export namespace AccountHolderActiveWebhookEvent {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -8179,9 +8284,12 @@ export namespace AccountHolderClosedWebhookEvent {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -8783,9 +8891,12 @@ export namespace AccountHolderClosedWebhookEvent {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -9468,9 +9579,12 @@ export namespace AccountHolderClosedWebhookEvent {
           line_2: string | null;
 
           /**
-           * Postal or ZIP code.
+           * Postal or ZIP code. Null when none was given for a country without postal codes:
+           * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+           * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+           * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
            */
-          postal_code: string;
+          postal_code: string | null;
 
           /**
            * State, province, or region, or null if not recorded.
@@ -10072,9 +10186,12 @@ export namespace AccountHolderClosedWebhookEvent {
           line_2: string | null;
 
           /**
-           * Postal or ZIP code.
+           * Postal or ZIP code. Null when none was given for a country without postal codes:
+           * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+           * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+           * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
            */
-          postal_code: string;
+          postal_code: string | null;
 
           /**
            * State, province, or region, or null if not recorded.
@@ -10435,9 +10552,12 @@ export namespace AccountHolderClosedWebhookEvent {
           line_2: string | null;
 
           /**
-           * Postal or ZIP code.
+           * Postal or ZIP code. Null when none was given for a country without postal codes:
+           * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+           * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+           * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
            */
-          postal_code: string;
+          postal_code: string | null;
 
           /**
            * State, province, or region, or null if not recorded.
@@ -11043,9 +11163,12 @@ export namespace AccountHolderClosedWebhookEvent {
           line_2: string | null;
 
           /**
-           * Postal or ZIP code.
+           * Postal or ZIP code. Null when none was given for a country without postal codes:
+           * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+           * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+           * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
            */
-          postal_code: string;
+          postal_code: string | null;
 
           /**
            * State, province, or region, or null if not recorded.
@@ -11357,9 +11480,12 @@ export namespace AccountHolderClosedWebhookEvent {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
@@ -11670,9 +11796,12 @@ export namespace AccountHolderClosedWebhookEvent {
         line_2: string | null;
 
         /**
-         * Postal or ZIP code.
+         * Postal or ZIP code. Null when none was given for a country without postal codes:
+         * AE, AG, AO, AQ, AW, BF, BI, BJ, BO, BQ, BS, BV, BW, BZ, CF, CG, CI, CK, CM, CW,
+         * DM, ER, FJ, GA, GD, GM, GQ, HK, JM, KM, KP, LY, ML, MO, MR, QA, RW, SB, SC, SL,
+         * SO, SR, SS, ST, SX, SY, TD, TG, TK, TO, TV, UG, UM, VU, YE, ZW.
          */
-        postal_code: string;
+        postal_code: string | null;
 
         /**
          * State, province, or region, or null if not recorded.
