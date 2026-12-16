@@ -2721,6 +2721,13 @@ export namespace ReturnInitiatedWebhookEvent {
     status: 'initiated' | 'submitted' | 'sent' | 'failed' | 'returned';
 
     /**
+     * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+     * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+     * sent, or when the rail has none.
+     */
+    tracking_reference: Payload.TrackingReference | null;
+
+    /**
      * Transaction hash for crypto returns, or null when not known. Only blockchain
      * rails support this field.
      */
@@ -2767,6 +2774,23 @@ export namespace ReturnInitiatedWebhookEvent {
        * Whether the return can be retried.
        */
       retry: boolean;
+    }
+
+    /**
+     * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+     * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+     * sent, or when the rail has none.
+     */
+    export interface TrackingReference {
+      /**
+       * Tracking reference type: UETR, IMAD, ACH trace number, or CHIPS sequence number.
+       */
+      type: 'uetr' | 'imad' | 'trace_number' | 'chips_sequence_number';
+
+      /**
+       * Rail-provided tracking identifier.
+       */
+      value: string;
     }
   }
 }
@@ -2874,6 +2898,13 @@ export namespace ReturnSubmittedWebhookEvent {
     status: 'initiated' | 'submitted' | 'sent' | 'failed' | 'returned';
 
     /**
+     * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+     * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+     * sent, or when the rail has none.
+     */
+    tracking_reference: Payload.TrackingReference | null;
+
+    /**
      * Transaction hash for crypto returns, or null when not known. Only blockchain
      * rails support this field.
      */
@@ -2920,6 +2951,23 @@ export namespace ReturnSubmittedWebhookEvent {
        * Whether the return can be retried.
        */
       retry: boolean;
+    }
+
+    /**
+     * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+     * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+     * sent, or when the rail has none.
+     */
+    export interface TrackingReference {
+      /**
+       * Tracking reference type: UETR, IMAD, ACH trace number, or CHIPS sequence number.
+       */
+      type: 'uetr' | 'imad' | 'trace_number' | 'chips_sequence_number';
+
+      /**
+       * Rail-provided tracking identifier.
+       */
+      value: string;
     }
   }
 }
@@ -3027,6 +3075,13 @@ export namespace ReturnSentWebhookEvent {
     status: 'initiated' | 'submitted' | 'sent' | 'failed' | 'returned';
 
     /**
+     * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+     * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+     * sent, or when the rail has none.
+     */
+    tracking_reference: Payload.TrackingReference | null;
+
+    /**
      * Transaction hash for crypto returns, or null when not known. Only blockchain
      * rails support this field.
      */
@@ -3073,6 +3128,23 @@ export namespace ReturnSentWebhookEvent {
        * Whether the return can be retried.
        */
       retry: boolean;
+    }
+
+    /**
+     * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+     * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+     * sent, or when the rail has none.
+     */
+    export interface TrackingReference {
+      /**
+       * Tracking reference type: UETR, IMAD, ACH trace number, or CHIPS sequence number.
+       */
+      type: 'uetr' | 'imad' | 'trace_number' | 'chips_sequence_number';
+
+      /**
+       * Rail-provided tracking identifier.
+       */
+      value: string;
     }
   }
 }
@@ -3180,6 +3252,13 @@ export namespace ReturnFailedWebhookEvent {
     status: 'initiated' | 'submitted' | 'sent' | 'failed' | 'returned';
 
     /**
+     * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+     * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+     * sent, or when the rail has none.
+     */
+    tracking_reference: Payload.TrackingReference | null;
+
+    /**
      * Transaction hash for crypto returns, or null when not known. Only blockchain
      * rails support this field.
      */
@@ -3226,6 +3305,23 @@ export namespace ReturnFailedWebhookEvent {
        * Whether the return can be retried.
        */
       retry: boolean;
+    }
+
+    /**
+     * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+     * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+     * sent, or when the rail has none.
+     */
+    export interface TrackingReference {
+      /**
+       * Tracking reference type: UETR, IMAD, ACH trace number, or CHIPS sequence number.
+       */
+      type: 'uetr' | 'imad' | 'trace_number' | 'chips_sequence_number';
+
+      /**
+       * Rail-provided tracking identifier.
+       */
+      value: string;
     }
   }
 }
@@ -3333,6 +3429,13 @@ export namespace ReturnReturnedWebhookEvent {
     status: 'initiated' | 'submitted' | 'sent' | 'failed' | 'returned';
 
     /**
+     * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+     * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+     * sent, or when the rail has none.
+     */
+    tracking_reference: Payload.TrackingReference | null;
+
+    /**
      * Transaction hash for crypto returns, or null when not known. Only blockchain
      * rails support this field.
      */
@@ -3379,6 +3482,23 @@ export namespace ReturnReturnedWebhookEvent {
        * Whether the return can be retried.
        */
       retry: boolean;
+    }
+
+    /**
+     * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+     * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+     * sent, or when the rail has none.
+     */
+    export interface TrackingReference {
+      /**
+       * Tracking reference type: UETR, IMAD, ACH trace number, or CHIPS sequence number.
+       */
+      type: 'uetr' | 'imad' | 'trace_number' | 'chips_sequence_number';
+
+      /**
+       * Rail-provided tracking identifier.
+       */
+      value: string;
     }
   }
 }

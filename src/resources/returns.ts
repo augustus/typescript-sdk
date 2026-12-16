@@ -150,6 +150,13 @@ export interface ReturnCreateResponse {
   status: 'initiated' | 'submitted' | 'sent' | 'failed' | 'returned';
 
   /**
+   * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+   * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+   * sent, or when the rail has none.
+   */
+  tracking_reference: ReturnCreateResponse.TrackingReference | null;
+
+  /**
    * Transaction hash for crypto returns, or null when not known. Only blockchain
    * rails support this field.
    */
@@ -196,6 +203,23 @@ export namespace ReturnCreateResponse {
      * Whether the return can be retried.
      */
     retry: boolean;
+  }
+
+  /**
+   * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+   * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+   * sent, or when the rail has none.
+   */
+  export interface TrackingReference {
+    /**
+     * Tracking reference type: UETR, IMAD, ACH trace number, or CHIPS sequence number.
+     */
+    type: 'uetr' | 'imad' | 'trace_number' | 'chips_sequence_number';
+
+    /**
+     * Rail-provided tracking identifier.
+     */
+    value: string;
   }
 }
 
@@ -271,6 +295,13 @@ export interface ReturnRetrieveResponse {
   status: 'initiated' | 'submitted' | 'sent' | 'failed' | 'returned';
 
   /**
+   * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+   * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+   * sent, or when the rail has none.
+   */
+  tracking_reference: ReturnRetrieveResponse.TrackingReference | null;
+
+  /**
    * Transaction hash for crypto returns, or null when not known. Only blockchain
    * rails support this field.
    */
@@ -317,6 +348,23 @@ export namespace ReturnRetrieveResponse {
      * Whether the return can be retried.
      */
     retry: boolean;
+  }
+
+  /**
+   * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+   * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+   * sent, or when the rail has none.
+   */
+  export interface TrackingReference {
+    /**
+     * Tracking reference type: UETR, IMAD, ACH trace number, or CHIPS sequence number.
+     */
+    type: 'uetr' | 'imad' | 'trace_number' | 'chips_sequence_number';
+
+    /**
+     * Rail-provided tracking identifier.
+     */
+    value: string;
   }
 }
 
@@ -392,6 +440,13 @@ export interface ReturnListResponse {
   status: 'initiated' | 'submitted' | 'sent' | 'failed' | 'returned';
 
   /**
+   * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+   * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+   * sent, or when the rail has none.
+   */
+  tracking_reference: ReturnListResponse.TrackingReference | null;
+
+  /**
    * Transaction hash for crypto returns, or null when not known. Only blockchain
    * rails support this field.
    */
@@ -438,6 +493,23 @@ export namespace ReturnListResponse {
      * Whether the return can be retried.
      */
     retry: boolean;
+  }
+
+  /**
+   * Rail network tracking identifier of the return with its type: UETR for SWIFT,
+   * IMAD for Fedwire, or the 15-digit trace number for ACH. Null until the return is
+   * sent, or when the rail has none.
+   */
+  export interface TrackingReference {
+    /**
+     * Tracking reference type: UETR, IMAD, ACH trace number, or CHIPS sequence number.
+     */
+    type: 'uetr' | 'imad' | 'trace_number' | 'chips_sequence_number';
+
+    /**
+     * Rail-provided tracking identifier.
+     */
+    value: string;
   }
 }
 

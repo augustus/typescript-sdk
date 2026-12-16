@@ -2678,7 +2678,9 @@ export interface CounterpartyCreateParams {
   /**
    * National tax or identity number of the counterparty, as issued in its country:
    * CPF or CNPJ in Brazil, Cédula or NIT in Colombia, CUIL or CUIT in Argentina, DNI
-   * or RUC in Peru, RUT in Chile. Free text, up to 127 characters.
+   * or RUC in Peru, RUT in Chile. Free text, up to 127 characters. A Fedwire payout
+   * accepts at most 35 characters, each one of A-Z, a-z, 0-9, space or . ? ! , ; :
+   * \_ @ & / \ ' " ` ~ ( ) < > $ # % + - = { } \* | [ ] ^.
    */
   legal_id?: string;
 
@@ -3159,7 +3161,9 @@ export interface CounterpartyUpdateParams {
   is_self_owned?: boolean;
 
   /**
-   * New legal identifier, or null to clear the current legal identifier.
+   * New legal identifier, or null to clear the current legal identifier. A Fedwire
+   * payout accepts at most 35 characters, each one of A-Z, a-z, 0-9, space or . ? !
+   * , ; : \_ @ & / \ ' " ` ~ ( ) < > $ # % + - = { } \* | [ ] ^.
    */
   legal_id?: string | null;
 
