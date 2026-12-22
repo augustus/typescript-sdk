@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.49.0](https://github.com/augustus/typescript-sdk/compare/v0.48.0...v0.49.0) (2026-12-22)
+
+
+### Features
+
+* **api:** new sdk build due to api update ([541d4e1](https://github.com/augustus/typescript-sdk/commit/541d4e1d2d348541f343a84dcbf77c81f81cf5b0))
+
 ## [0.48.0](https://github.com/augustus/typescript-sdk/compare/v0.47.0...v0.48.0) (2026-12-22)
 
 
