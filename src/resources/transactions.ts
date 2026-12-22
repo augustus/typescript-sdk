@@ -149,13 +149,13 @@ export namespace TransactionRetrieveResponse {
    */
   export interface Counterparty {
     /**
-     * Financial address of the counterparty.
+     * Financial address of the counterparty, as the payment rail reported it.
      */
     financial_address:
-      | Counterparty.AbaFinancialAddress
+      | Counterparty.ReportedAbaFinancialAddress
       | Counterparty.IbanFinancialAddress
       | Counterparty.SortCodeFinancialAddress
-      | Counterparty.BicFinancialAddress
+      | Counterparty.ReportedBicFinancialAddress
       | Counterparty.CryptoWalletFinancialAddress;
 
     /**
@@ -165,16 +165,17 @@ export namespace TransactionRetrieveResponse {
   }
 
   export namespace Counterparty {
-    export interface AbaFinancialAddress {
+    export interface ReportedAbaFinancialAddress {
       /**
        * Name of the account holder.
        */
       account_holder_name: string;
 
       /**
-       * Bank account number.
+       * Bank account number, or null when the rail did not report it. ACH does not carry
+       * the account number of the sender.
        */
-      account_number: string;
+      account_number: string | null;
 
       /**
        * Whether the account is a checking or a savings account, or null if not provided.
@@ -241,16 +242,17 @@ export namespace TransactionRetrieveResponse {
       type: 'sort_code';
     }
 
-    export interface BicFinancialAddress {
+    export interface ReportedBicFinancialAddress {
       /**
        * Name of the account holder.
        */
       account_holder_name: string;
 
       /**
-       * Local-format bank account number.
+       * Local-format bank account number, or null when the rail did not report it. A
+       * SWIFT payment can name the bank of the sender without an account.
        */
-      account_number: string;
+      account_number: string | null;
 
       /**
        * Whether the account is a checking or a savings account, or null if not provided.
@@ -721,13 +723,13 @@ export namespace TransactionListResponse {
    */
   export interface Counterparty {
     /**
-     * Financial address of the counterparty.
+     * Financial address of the counterparty, as the payment rail reported it.
      */
     financial_address:
-      | Counterparty.AbaFinancialAddress
+      | Counterparty.ReportedAbaFinancialAddress
       | Counterparty.IbanFinancialAddress
       | Counterparty.SortCodeFinancialAddress
-      | Counterparty.BicFinancialAddress
+      | Counterparty.ReportedBicFinancialAddress
       | Counterparty.CryptoWalletFinancialAddress;
 
     /**
@@ -737,16 +739,17 @@ export namespace TransactionListResponse {
   }
 
   export namespace Counterparty {
-    export interface AbaFinancialAddress {
+    export interface ReportedAbaFinancialAddress {
       /**
        * Name of the account holder.
        */
       account_holder_name: string;
 
       /**
-       * Bank account number.
+       * Bank account number, or null when the rail did not report it. ACH does not carry
+       * the account number of the sender.
        */
-      account_number: string;
+      account_number: string | null;
 
       /**
        * Whether the account is a checking or a savings account, or null if not provided.
@@ -813,16 +816,17 @@ export namespace TransactionListResponse {
       type: 'sort_code';
     }
 
-    export interface BicFinancialAddress {
+    export interface ReportedBicFinancialAddress {
       /**
        * Name of the account holder.
        */
       account_holder_name: string;
 
       /**
-       * Local-format bank account number.
+       * Local-format bank account number, or null when the rail did not report it. A
+       * SWIFT payment can name the bank of the sender without an account.
        */
-      account_number: string;
+      account_number: string | null;
 
       /**
        * Whether the account is a checking or a savings account, or null if not provided.
