@@ -63,6 +63,7 @@ describe('resource accounts', () => {
     const response = await client.accounts.list({
       account_program_id: '550e8400-e29b-41d4-a716-446655440002',
       account_holder_name: 'x',
+      account_holder_type: 'self',
       account_number: 'x',
       cursor: 'cursor',
       limit: 1,

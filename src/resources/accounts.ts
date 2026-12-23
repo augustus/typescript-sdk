@@ -131,6 +131,13 @@ export interface AccountCreateResponse {
   id: string;
 
   /**
+   * Who holds the account. `self`: you hold the account, such as the root account of
+   * an FBO program or an operating account. `customer`: one of your customers holds
+   * the account, such as an FBO virtual account.
+   */
+  account_holder_type: 'self' | 'customer';
+
+  /**
    * Asset type of the account.
    */
   asset_type: 'fiat' | 'crypto';
@@ -335,6 +342,13 @@ export interface AccountRetrieveResponse {
    * Unique identifier of the account.
    */
   id: string;
+
+  /**
+   * Who holds the account. `self`: you hold the account, such as the root account of
+   * an FBO program or an operating account. `customer`: one of your customers holds
+   * the account, such as an FBO virtual account.
+   */
+  account_holder_type: 'self' | 'customer';
 
   /**
    * Asset type of the account.
@@ -543,6 +557,13 @@ export interface AccountListResponse {
   id: string;
 
   /**
+   * Who holds the account. `self`: you hold the account, such as the root account of
+   * an FBO program or an operating account. `customer`: one of your customers holds
+   * the account, such as an FBO virtual account.
+   */
+  account_holder_type: 'self' | 'customer';
+
+  /**
    * Asset type of the account.
    */
   asset_type: 'fiat' | 'crypto';
@@ -749,6 +770,13 @@ export interface AccountCloseResponse {
   id: string;
 
   /**
+   * Who holds the account. `self`: you hold the account, such as the root account of
+   * an FBO program or an operating account. `customer`: one of your customers holds
+   * the account, such as an FBO virtual account.
+   */
+  account_holder_type: 'self' | 'customer';
+
+  /**
    * Asset type of the account.
    */
   asset_type: 'fiat' | 'crypto';
@@ -953,6 +981,13 @@ export interface AccountFreezeResponse {
    * Unique identifier of the account.
    */
   id: string;
+
+  /**
+   * Who holds the account. `self`: you hold the account, such as the root account of
+   * an FBO program or an operating account. `customer`: one of your customers holds
+   * the account, such as an FBO virtual account.
+   */
+  account_holder_type: 'self' | 'customer';
 
   /**
    * Asset type of the account.
@@ -1199,6 +1234,13 @@ export interface AccountUnfreezeResponse {
   id: string;
 
   /**
+   * Who holds the account. `self`: you hold the account, such as the root account of
+   * an FBO program or an operating account. `customer`: one of your customers holds
+   * the account, such as an FBO virtual account.
+   */
+  account_holder_type: 'self' | 'customer';
+
+  /**
    * Asset type of the account.
    */
   asset_type: 'fiat' | 'crypto';
@@ -1427,6 +1469,11 @@ export interface AccountListParams extends CursorPageParams {
    * Filter by account holder name (case-insensitive phrase match).
    */
   account_holder_name?: string;
+
+  /**
+   * Filter by who holds the account. Use `self` to find your own root account.
+   */
+  account_holder_type?: 'self' | 'customer';
 
   /**
    * Filter by exact fiat account number.

@@ -12451,6 +12451,13 @@ export namespace AccountActivatedWebhookEvent {
     id: string;
 
     /**
+     * Who holds the account. `self`: you hold the account, such as the root account of
+     * an FBO program or an operating account. `customer`: one of your customers holds
+     * the account, such as an FBO virtual account.
+     */
+    account_holder_type: 'self' | 'customer';
+
+    /**
      * Asset type of the account.
      */
     asset_type: 'fiat' | 'crypto';
@@ -12687,6 +12694,13 @@ export namespace AccountUnfrozenWebhookEvent {
      * Unique identifier of the account.
      */
     id: string;
+
+    /**
+     * Who holds the account. `self`: you hold the account, such as the root account of
+     * an FBO program or an operating account. `customer`: one of your customers holds
+     * the account, such as an FBO virtual account.
+     */
+    account_holder_type: 'self' | 'customer';
 
     /**
      * Asset type of the account.
@@ -12927,6 +12941,13 @@ export namespace AccountFrozenWebhookEvent {
     id: string;
 
     /**
+     * Who holds the account. `self`: you hold the account, such as the root account of
+     * an FBO program or an operating account. `customer`: one of your customers holds
+     * the account, such as an FBO virtual account.
+     */
+    account_holder_type: 'self' | 'customer';
+
+    /**
      * Asset type of the account.
      */
     asset_type: 'fiat' | 'crypto';
@@ -13163,6 +13184,13 @@ export namespace AccountClosedWebhookEvent {
      * Unique identifier of the account.
      */
     id: string;
+
+    /**
+     * Who holds the account. `self`: you hold the account, such as the root account of
+     * an FBO program or an operating account. `customer`: one of your customers holds
+     * the account, such as an FBO virtual account.
+     */
+    account_holder_type: 'self' | 'customer';
 
     /**
      * Asset type of the account.
